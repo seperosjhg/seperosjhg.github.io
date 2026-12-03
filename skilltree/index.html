@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="조차장(조현규)의 2026년 성장 기록. 글·SNS·블로그·강의·알아서홍보·수익화 여섯 갈래 업적을 게임 스킬트리로 정리했습니다.">
+<meta property="og:title" content="조차장 성장 스킬트리 2026">
+<meta property="og:description" content="비개발자 직장인이 AI로 연 문들, 달마다 기록합니다.">
+<title>조차장 성장 스킬트리 2026</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.1/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
+<style>
+/* =====================================================================
+   Montage kit for plain HTML (Wanted Design System, MIT)
+   Source: github.com/wanteddev/montage-web packages/theme + packages/core styles
+   Usage: paste into <style>. Set <html data-theme="dark"> (default) or "light".
+   Font: <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.1/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
+   ===================================================================== */
+:root{
+  --font: "Wanted Sans Variable","Wanted Sans","Pretendard",-apple-system,"Malgun Gothic",sans-serif;
+  /* atomic */
+  --blue-40:#0054D1; --blue-45:#005EEB; --blue-50:#0066FF; --blue-55:#1A75FF; --blue-60:#3385FF; --blue-95:#EAF2FE;
+  --green-50:#00BF40; --green-60:#1ED45A; --orange-50:#FF9200; --orange-60:#FFA938; --red-50:#FF4242; --red-60:#FF6363;
+  --violet-50:#6541F2; --violet-60:#7D5EF7; --cyan-50:#00BDDE; --cyan-60:#28D0ED; --lime-50:#58CF04;
+  /* radius (px) */
+  --r-4:4px; --r-8:8px; --r-10:10px; --r-12:12px; --r-14:14px; --r-16:16px; --r-20:20px; --r-24:24px; --r-full:9999px;
+  /* elevation (same in both themes) */
+  --shadow-xs:0 1px 2px -1px rgba(23,23,23,.10);
+  --shadow-s:0 2px 4px -2px rgba(23,23,23,.06),0 4px 6px -1px rgba(23,23,23,.06);
+  --shadow-m:0 4px 6px -2px rgba(23,23,23,.07),0 10px 15px -3px rgba(23,23,23,.07);
+  --shadow-l:0 6px 10px -4px rgba(23,23,23,.08),0 16px 24px -6px rgba(23,23,23,.08);
+  --shadow-xl:0 10px 15px -5px rgba(23,23,23,.10),0 24px 38px -10px rgba(23,23,23,.12);
+}
+/* semantic: dark (user default) */
+[data-theme="dark"]{
+  --bg:#1B1C1E;               /* background.neutral.primary (coolNeutral 15) */
+  --bg-2:#0F0F10;             /* background.neutral.secondary (coolNeutral 5) */
+  --surface:#1B1C1E;          /* surface.neutral.primary */
+  --surface-2:rgba(112,115,124,.22); --surface-3:rgba(112,115,124,.12); --surface-strong:rgba(112,115,124,.28);
+  --elevated:#212225; --elevated-2:#141415;
+  --fg:#F7F7F8; --fg-strong:#FFFFFF; --fg-2:rgba(194,196,200,.88); --fg-3:rgba(174,176,182,.61); --fg-4:rgba(174,176,182,.28);
+  --fg-disable:rgba(152,155,162,.16); --surface-disable:#2E2F33;
+  --line:rgba(112,115,124,.32); --line-2:rgba(112,115,124,.28); --line-3:rgba(112,115,124,.22);
+  --brand:#3385FF; --brand-strong:#1A75FF; --brand-subtle:rgba(51,133,255,.05); --brand-line:rgba(51,133,255,.28); --brand-focus:rgba(51,133,255,.12);
+  --positive:#1ED45A; --cautionary:#FFA938; --negative:#FF6363;
+  --positive-bg:rgba(30,212,90,.08); --cautionary-bg:rgba(255,169,56,.08); --negative-bg:rgba(255,99,99,.08);
+}
+/* semantic: light */
+[data-theme="light"]{
+  --bg:#FFFFFF; --bg-2:#F7F7F8;
+  --surface:#FFFFFF;
+  --surface-2:rgba(112,115,124,.08); --surface-3:rgba(112,115,124,.05); --surface-strong:rgba(112,115,124,.16);
+  --elevated:#FFFFFF; --elevated-2:#F7F7F8;
+  --fg:#171719; --fg-strong:#000000; --fg-2:rgba(46,47,51,.88); --fg-3:rgba(55,56,60,.61); --fg-4:rgba(55,56,60,.28);
+  --fg-disable:rgba(55,56,60,.16); --surface-disable:#F4F4F5;
+  --line:rgba(112,115,124,.22); --line-2:rgba(112,115,124,.16); --line-3:rgba(112,115,124,.08);
+  --brand:#0066FF; --brand-strong:#005EEB; --brand-subtle:rgba(0,102,255,.05); --brand-line:rgba(0,102,255,.28); --brand-focus:rgba(0,102,255,.12);
+  --positive:#00BF40; --cautionary:#FF9200; --negative:#FF4242;
+  --positive-bg:rgba(0,191,64,.08); --cautionary-bg:rgba(255,146,0,.08); --negative-bg:rgba(255,66,66,.08);
+}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:16px;line-height:24px;letter-spacing:.0057em;-webkit-font-smoothing:antialiased}
+
+/* ---------- Typography (size/line-height, letter-spacing; bold = 700 up to title3, 600 below) ---------- */
+.t-display1{font-size:56px;line-height:72px;letter-spacing:-.0319em;font-weight:700}
+.t-display2{font-size:40px;line-height:52px;letter-spacing:-.0282em;font-weight:700}
+.t-display3{font-size:36px;line-height:48px;letter-spacing:-.027em;font-weight:700}
+.t-title1{font-size:32px;line-height:44px;letter-spacing:-.0253em;font-weight:700}
+.t-title2{font-size:28px;line-height:38px;letter-spacing:-.0236em;font-weight:700}
+.t-title3{font-size:24px;line-height:32px;letter-spacing:-.023em;font-weight:700}
+.t-heading1{font-size:22px;line-height:30px;letter-spacing:-.0194em;font-weight:600}
+.t-heading2{font-size:20px;line-height:28px;letter-spacing:-.012em;font-weight:600}
+.t-headline1{font-size:18px;line-height:26px;letter-spacing:-.002em;font-weight:600}
+.t-headline2{font-size:17px;line-height:24px;letter-spacing:0;font-weight:600}
+.t-body1{font-size:16px;line-height:24px;letter-spacing:.0057em}
+.t-body1r{font-size:16px;line-height:26px;letter-spacing:.0057em}
+.t-body2{font-size:15px;line-height:22px;letter-spacing:.0096em}
+.t-body2r{font-size:15px;line-height:24px;letter-spacing:.0096em}
+.t-label1{font-size:14px;line-height:20px;letter-spacing:.0145em}
+.t-label1r{font-size:14px;line-height:22px;letter-spacing:.0145em}
+.t-label2{font-size:13px;line-height:18px;letter-spacing:.0194em}
+.t-caption1{font-size:12px;line-height:16px;letter-spacing:.0252em}
+.t-caption2{font-size:11px;line-height:14px;letter-spacing:.0311em}
+.w-r{font-weight:400}.w-m{font-weight:500}.w-b{font-weight:600}
+.c-strong{color:var(--fg-strong)}.c-2{color:var(--fg-2)}.c-3{color:var(--fg-3)}.c-brand{color:var(--brand)}
+
+/* ---------- Layout ---------- */
+.container{width:100%;max-width:1200px;margin:0 auto;padding:0 20px}
+@media (min-width:768px){.container{padding:0 40px}}
+/* breakpoints: sm 768, md 992, lg 1200, xl 1600. Mobile = 767px 이하 */
+
+/* ---------- Button (height fixed per size; radius never changed) ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;cursor:pointer;font-family:inherit;font-weight:600;text-decoration:none;white-space:nowrap;position:relative;transition:filter .12s}
+.btn-l{min-height:48px;padding:13px 20px;border-radius:var(--r-14);font-size:15px;line-height:22px}   /* body2 bold */
+.btn-m{min-height:40px;padding:10px 16px;border-radius:var(--r-12);font-size:14px;line-height:20px;gap:4px} /* label1 bold */
+.btn-s{min-height:32px;padding:8px 12px;border-radius:var(--r-10);font-size:12px;line-height:16px;gap:4px} /* caption1 bold */
+.btn-xs{min-height:28px;padding:6px 10px;border-radius:var(--r-8);font-size:12px;line-height:16px;gap:4px}
+.btn-solid-primary{background:var(--brand);color:#fff}
+.btn-solid-assistive{background:var(--surface-2);color:var(--fg-2)}
+.btn-solid-negative{background:var(--negative-bg);color:var(--negative)}
+.btn-outlined-primary{background:transparent;color:var(--brand);box-shadow:inset 0 0 0 1px var(--line-2)}
+.btn-outlined-assistive{background:transparent;color:var(--fg);box-shadow:inset 0 0 0 1px var(--line-2)}
+.btn:hover{filter:brightness(1.06)} .btn:active{filter:brightness(.94)}
+.btn[disabled]{background:var(--surface-disable);color:var(--fg-disable);box-shadow:none;cursor:default}
+
+/* ---------- Text button (no bg/border) ---------- */
+.tbtn{display:inline-flex;align-items:center;gap:4px;background:none;border:0;padding:5px 0;min-height:32px;font:inherit;font-size:15px;line-height:22px;font-weight:600;color:var(--brand);cursor:pointer;text-decoration:none}
+.tbtn-s{min-height:28px;padding:4px 0;font-size:14px;line-height:20px}
+.tbtn.assistive{color:var(--fg-2)}
+
+/* ---------- Chip (clickable value / filter) ---------- */
+.chip{display:inline-flex;align-items:center;gap:2px;font-family:inherit;font-weight:500;cursor:pointer;background:transparent;color:var(--fg-2);box-shadow:inset 0 0 0 1px var(--line-2);border:0}
+.chip-l{min-height:40px;padding:10px 12px;border-radius:var(--r-12);font-size:14px;line-height:20px}
+.chip-m{min-height:36px;padding:9px 10px;border-radius:var(--r-10);font-size:13px;line-height:18px}
+.chip-s{min-height:32px;padding:8px;border-radius:var(--r-10);font-size:12px;line-height:16px}
+.chip.is-active{background:var(--fg);color:var(--bg);box-shadow:none}
+
+/* ---------- Content badge (label only, never clickable) ---------- */
+.badge{display:inline-flex;align-items:center;gap:4px;font-weight:500;width:fit-content}
+.badge-m{padding:5px 8px;border-radius:var(--r-10);font-size:13px;line-height:18px}
+.badge-s{padding:4px 6px;border-radius:var(--r-8);font-size:12px;line-height:16px}
+.badge-xs{padding:3px 6px;border-radius:var(--r-8);font-size:11px;line-height:14px;gap:2px}
+.badge-neutral{background:var(--surface-2);color:var(--fg-2)}
+.badge-brand{background:var(--brand-focus);color:var(--brand)}
+.badge-positive{background:var(--positive-bg);color:var(--positive)}
+.badge-cautionary{background:var(--cautionary-bg);color:var(--cautionary)}
+.badge-negative{background:var(--negative-bg);color:var(--negative)}
+.badge-outlined{background:transparent;box-shadow:inset 0 0 0 1px var(--line-2);color:var(--fg-2)}
+.badges{display:flex;flex-wrap:wrap;gap:6px}  /* 8px when medium */
+
+/* ---------- Card (thumbnail 3:2 desktop / 4:3 mobile, radius 12, heading 2 lines, caption 1 line) ---------- */
+.card{display:flex;flex-direction:column;gap:12px;color:inherit;text-decoration:none}
+.card-thumb{width:100%;aspect-ratio:3/2;border-radius:var(--r-12);overflow:hidden;background:var(--surface-3);box-shadow:inset 0 0 0 1px var(--line-3)}
+.card-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.card-body{display:flex;flex-direction:column;gap:4px}
+.card-heading{font-size:16px;line-height:24px;font-weight:600;color:var(--fg-strong);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card-caption{font-size:13px;line-height:18px;font-weight:500;color:var(--fg-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:767px){.card-thumb{aspect-ratio:4/3}.card-heading{font-size:15px;line-height:22px}}
+/* Box card (no thumbnail): surface + 1px line, radius 16, padding 20-24 */
+.box{background:var(--elevated);border-radius:var(--r-16);padding:20px;box-shadow:inset 0 0 0 1px var(--line-3)}
+
+/* ---------- List card (thumb 120px desktop / 96px mobile, heading/caption 1 line) ---------- */
+.lcard{display:flex;gap:16px;align-items:center;color:inherit;text-decoration:none;padding:12px 0}
+.lcard-thumb{flex:0 0 120px;aspect-ratio:3/2;border-radius:var(--r-12);overflow:hidden;background:var(--surface-3)}
+.lcard-heading{font-size:16px;line-height:24px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lcard-caption{font-size:13px;line-height:18px;color:var(--fg-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lcard + .lcard{border-top:1px solid var(--line-3)}
+@media (max-width:767px){.lcard{gap:12px}.lcard-thumb{flex-basis:96px}}
+
+/* ---------- Section header (title max 2 lines; trailing aligned to baseline) ---------- */
+.shead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:16px}
+.shead h2,.shead h3{margin:0;color:var(--fg-strong);font-weight:700}
+.shead-l h2{font-size:28px;line-height:38px;letter-spacing:-.0236em}   /* desktop large */
+.shead-m h2{font-size:22px;line-height:30px;letter-spacing:-.0194em;font-weight:600}
+@media (max-width:767px){.shead-l h2{font-size:24px;line-height:32px}.shead-m h2{font-size:20px;line-height:28px}}
+
+/* ---------- Tab (underline 2px, gap 20px) ---------- */
+.tabs{display:flex;gap:20px;border-bottom:1px solid var(--line-3);overflow-x:auto}
+.tab{position:relative;padding:12px 0;font:inherit;font-size:17px;line-height:24px;font-weight:600;color:var(--fg-3);background:none;border:0;cursor:pointer;white-space:nowrap}
+.tab.is-active{color:var(--fg-strong)}
+.tab.is-active::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--fg-strong)}
+
+/* ---------- Table (desktop only; head 44px, cell padding 16/20, numbers right-aligned) ---------- */
+.table-wrap{border-radius:var(--r-12);overflow:hidden;box-shadow:inset 0 0 0 1px var(--line-3)}
+.table{width:100%;border-collapse:collapse;font-size:14px;line-height:20px}
+.table th{height:44px;padding:8px 20px;text-align:left;font-weight:600;color:var(--fg-3);background:var(--surface-3);font-size:13px}
+.table td{min-height:44px;padding:16px 20px;border-top:1px solid var(--line-3);color:var(--fg)}
+.table .num{text-align:right;font-variant-numeric:tabular-nums}
+
+/* ---------- Section message (inline notice, radius 12, padding 12) ---------- */
+.smsg{display:flex;gap:8px;padding:12px;border-radius:var(--r-12);font-size:14px;line-height:22px;background:var(--surface-3);color:var(--fg-2)}
+.smsg.info{background:var(--brand-subtle);color:var(--fg)} .smsg.positive{background:var(--positive-bg)} .smsg.cautionary{background:var(--cautionary-bg)} .smsg.negative{background:var(--negative-bg)}
+
+/* ---------- Top navigation (min-height 56, padding 16) ---------- */
+.topnav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-3)}
+.topnav-in{display:flex;align-items:center;gap:20px;min-height:56px}
+
+/* ---------- Fallback view (empty / error) ---------- */
+.fallback{display:flex;flex-direction:column;align-items:center;gap:8px;padding:48px 20px;text-align:center;color:var(--fg-3)}
+
+/* ---------- Focus (accessibility) ---------- */
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ---- game layer ---- */
+:root{
+  --c-write:#3385FF; --c-sns:#A970FF; --c-blog:#00BF40; --c-teach:#FF9200; --c-biz:#00B8C2; --c-money:#F5B700;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);min-height:100vh;
+  background-image:radial-gradient(circle at 1px 1px, rgba(255,255,255,.05) 1px, transparent 0);background-size:22px 22px}
+.wrap{max-width:1360px;margin:0 auto;padding:28px 24px 60px}
+.hud{display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between;margin-bottom:22px}
+.hud h1{margin:0;font-size:26px;font-weight:800;letter-spacing:-.02em}
+.hud .sub{color:var(--fg-2, #aaa);font-size:14px;margin-top:4px}
+.stats{display:flex;gap:10px;flex-wrap:wrap}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:112px}
+.stat b{display:block;font-size:20px;font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;opacity:.7}
+.map{position:relative;display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto auto auto;gap:44px 56px;align-items:start}
+svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.core{grid-column:2;grid-row:2;z-index:1;align-self:center;text-align:center;background:var(--surface);border:2px solid var(--brand);border-radius:20px;padding:22px 18px;box-shadow:0 0 0 6px rgba(51,133,255,.12),0 0 40px rgba(51,133,255,.25)}
+.avatar{width:84px;height:84px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;font-size:30px;font-weight:800;background:var(--surface-2);border:3px solid var(--brand);color:var(--brand)}
+.core .name{font-size:22px;font-weight:800}
+.core .cls{font-size:13px;opacity:.75;margin:4px 0 12px}
+.lv{display:inline-block;background:var(--brand);color:#fff;font-weight:800;border-radius:8px;padding:3px 10px;font-size:13px;margin-bottom:10px}
+.xp{height:12px;border-radius:6px;background:var(--surface-2);overflow:hidden;border:1px solid var(--line)}
+.xp i{display:block;height:100%;background:var(--brand)}
+.xpt{font-size:12px;opacity:.75;margin-top:6px;font-variant-numeric:tabular-nums}
+.br{z-index:1;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--bc);border-radius:16px;padding:14px 14px 10px}
+.br h2{margin:0 0 2px;font-size:17px;display:flex;align-items:center;gap:8px}
+.br h2 .ic{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-size:13px;font-weight:800;background:color-mix(in srgb,var(--bc) 22%,transparent);color:var(--bc)}
+.br .bl{font-size:12px;opacity:.7;margin:0 0 10px 36px}
+.br .lvb{margin-left:auto;font-size:12px;font-weight:700;color:var(--bc)}
+.node{position:relative;display:flex;gap:10px;padding:8px 0 8px 0}
+.node:not(:last-child)::after{content:"";position:absolute;left:13px;top:34px;bottom:-8px;width:2px;background:color-mix(in srgb,var(--bc) 45%,transparent)}
+.dot{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;background:var(--bc);color:#111;box-shadow:0 0 12px color-mix(in srgb,var(--bc) 60%,transparent)}
+.node.lock .dot{background:transparent;border:2px dashed var(--line);color:var(--fg);box-shadow:none;opacity:.7}
+.node.lock .ttl{opacity:.6}
+.ttl{font-size:14px;font-weight:700;line-height:1.35}
+.meta{font-size:12px;opacity:.72;margin-top:2px;line-height:1.4}
+.num{display:inline-block;margin-top:4px;font-size:12px;font-weight:700;color:var(--bc);background:color-mix(in srgb,var(--bc) 14%,transparent);border-radius:6px;padding:2px 7px;font-variant-numeric:tabular-nums}
+.pos-1{grid-column:1;grid-row:1}.pos-2{grid-column:2;grid-row:1}.pos-3{grid-column:3;grid-row:1}
+.pos-4{grid-column:1;grid-row:2}.pos-5{grid-column:3;grid-row:2}
+.pos-6{grid-column:1;grid-row:3}.pos-7{grid-column:2;grid-row:3}.pos-8{grid-column:3;grid-row:3}
+.sec{margin-top:42px}
+.sec h3{font-size:18px;margin:0 0 12px}
+.bars{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 40px}
+.bar{display:grid;grid-template-columns:120px 1fr 72px;gap:10px;align-items:center;font-size:13px}
+.bar .tr{height:12px;background:var(--surface-2);border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.bar .tr i{display:block;height:100%}
+.bar .v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.bar .f{grid-column:2/4;font-size:11px;opacity:.6;margin-top:-6px}
+.log{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.mon{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px}
+.mon .m{font-weight:800;font-size:15px;display:flex;justify-content:space-between}
+.mon .m small{font-weight:700;color:var(--brand)}
+.mon ul{margin:8px 0 0;padding-left:16px;font-size:12px;line-height:1.55;opacity:.85}
+.mon.quiet{opacity:.55}
+.note{font-size:12px;opacity:.6;margin-top:18px;line-height:1.6}
+.legend{display:flex;gap:14px;font-size:12px;opacity:.75;align-items:center;flex-wrap:wrap}
+.legend .d{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--brand);vertical-align:-2px;margin-right:4px}
+.legend .d.l{background:transparent;border:2px dashed var(--line)}
+@media (max-width:1023px){
+  .map{grid-template-columns:1fr 1fr;gap:20px}
+  .core{grid-column:1/3;grid-row:1}
+  [class*="pos-"]{grid-column:auto;grid-row:auto}
+  svg.links{display:none}
+}
+@media (max-width:767px){
+  .wrap{padding:18px 14px 40px}
+  .map{grid-template-columns:1fr}
+  .core{grid-column:1}
+  .bar{grid-template-columns:96px 1fr 60px}.bars{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hud">
+    <div>
+      <h1>조차장 성장 스킬트리</h1>
+      <div class="sub">2026년 4월 클로드 코드 첫 실행부터 지금까지, 밖으로 보인 활동과 성과 · 마지막 업데이트 <span id="updated">2026-12-03</span></div>
+    </div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="legend" style="margin-bottom:16px"><span><i class="d"></i>달성한 업적</span><span><i class="d l"></i>다음 퀘스트(진행 중)</span><span>숫자 옆 날짜는 그 숫자를 확인한 날</span></div>
+  <div class="map" id="map">
+    <svg class="links" id="links"></svg>
+    <div class="core" id="core">
+      <div class="avatar">조</div>
+      <div class="lv" id="lv">Lv.9</div>
+      <div class="name">조차장</div>
+      <div class="cls">직업: 공공 IT 15년차 · 비개발자 AI 모험가</div>
+      <div class="xp"><i id="xpbar"></i></div>
+      <div class="xpt" id="xpt"></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h3>능력치: 채널별 모인 사람 (0에서 시작)</h3>
+    <div class="bars" id="bars"></div>
+  </div>
+
+  <div class="sec">
+    <h3>퀘스트 로그: 달마다 연 문</h3>
+    <div class="log" id="log"></div>
+  </div>
+
+  <div class="note">
+    숫자는 각 화면에서 직접 확인한 값이고 옆에 확인 날짜를 적었습니다. 클립·틱톡 팔로워는 대부분 맞팔로 늘어난 숫자입니다. 채널 합계는 같은 사람이 겹칠 수 있습니다.<br>
+    5~6월은 밖으로 드러난 활동 기록이 없어 "수련기"로 두었습니다. 새 업적이 생길 때마다 이 화면을 이어서 채워 갑니다.
+  </div>
+</div>
+<script>
+const B = [
+ {id:'write', pos:1, c:'var(--c-write)', ic:'글', name:'작가', line:'요즘IT · 퍼블리 · 브런치 · 오마이뉴스 · 미디엄', nodes:[
+   {t:'오마이뉴스 첫 기사 송고', d:'7/25', m:'시민기자 데뷔'},
+   {t:'요즘IT 연재 시작', d:'7/29', m:'비개발자 클로드 코드 업무 자동화', n:'8월 발행 38편 중 조회 3위'},
+   {t:'퍼블리 오리지널 저자 계약', d:'8/26', m:'첫 글 9/15 발행'},
+   {t:'브런치북 「뒤늦게 도착하는 마음」', d:'9/19', m:'제14회 브런치 공모전 8편 응모'},
+   {t:'오마이뉴스 기사 첫 채택 (잉걸)', d:'10/20', n:'조회 1,864'},
+   {t:'퍼블리 2호 글, 대기업 C사 사내 교육 콘텐츠 선정', d:'11/9'},
+   {t:'요즘IT 누적 8편', d:'12/1', n:'조회 3.5만 · 좋아요 117 · 구독 148'},
+   {t:'요즘IT 9번째 글 「2주를 15분 단위로 쪼개 봤다」', d:'12/3 예정', lock:1},
+   {t:'브런치 공모전 결과', d:'2027년 2월 초', lock:1}
+ ]},
+ {id:'sns', pos:2, c:'var(--c-sns)', ic:'SNS', name:'SNS 영토', line:'스레드 · 클립 · 틱톡 · 유튜브 · 인스타 · 링크드인', nodes:[
+   {t:'스레드 @cho_chajang 시작', d:'9/22', m:'0명에서 출발'},
+   {t:'스레드 팔로워 1,872명', d:'10/24', n:'30일 조회 46.5만'},
+   {t:'링크드인 개설', d:'10/15'},
+   {t:'느림보와 뽀시래기, 클립·틱톡 개설', d:'10/16', m:'아들 둘과 목소리 더빙'},
+   {t:'인스타그램 하루 4편 예약 운영', d:'11/28~', n:'팔로워 1,041'},
+   {t:'스레드 팔로워 2,392명', d:'12/3', m:'"영업초보 성장기"로 새 단장'},
+   {t:'클립 팔로워 5,263명', d:'11/27', m:'클립 수익 조건 팔로워 1,000명 넘김'},
+   {t:'유튜브 구독 100명', d:'지금 70명', lock:1}
+ ]},
+ {id:'blog', pos:3, c:'var(--c-blog)', ic:'블', name:'블로그 성채', line:'네이버 블로그 · 영문판 · 뉴스레터 · 투비', nodes:[
+   {t:'블로그 자동 예약 가동', d:'9/27', m:'메모 한 줄이 글과 예약으로'},
+   {t:'하루 4편 시리즈 체제', d:'10/14', m:'인문학 · 클로드 · 아들 · (11/21부터) 영업'},
+   {t:'구글 블로거 영문판 개설', d:'11/16'},
+   {t:'뉴스레터 4곳 개설', d:'11/25', m:'메일리 · 서브스택 · 포스타입 · 스티비'},
+   {t:'투비컨티뉴드 작가 등록', d:'12/1', m:'매일 07:00 연재'},
+   {t:'블로그 이웃 1,007명', d:'12/3', n:'하루 방문 70명 안팎'},
+   {t:'네이버 AI 브리핑 인용 누적 5.8천', d:'12/3', n:'12월 사흘 만에 624회'},
+   {t:'네이버 메이트 선정 (AI 인용 기준, 지원금)', d:'도전 중', lock:1}
+ ]},
+ {id:'teach', pos:4, c:'var(--c-teach)', ic:'강', name:'강의·전파', line:'교육 · 사내 공유 · 온라인 강의', nodes:[
+   {t:'클로드 코드 입문 교육 1시간', d:'8/11', m:'현장 실무자 대상 첫 강의'},
+   {t:'사내 AI 게시판 첫 공유 글', d:'8/19', n:'조회 153'},
+   {t:'사업관리 정기 교육 (월 1회)', d:'2026 매달'},
+   {t:'복지관 직원 앞 블로그 자동화 시연', d:'11월', m:'내년 직원 교육 제안으로 이어짐'},
+   {t:'인프런 강의 제출 (12강, 9,900원)', d:'11/28', m:'얼굴 없이 조차장 캐릭터로'},
+   {t:'인프런 강의 공개', d:'심사 결과 대기', lock:1}
+ ]},
+ {id:'biz', pos:5, c:'var(--c-biz)', ic:'홍', name:'알아서홍보', line:'찾아가는 블로그·스레드 홍보 자동화 세팅', nodes:[
+   {t:'첫 방문 세팅 2곳', d:'11/3', m:'반응이 좋아 서비스로'},
+   {t:'리틀리 사례 갤러리 공개', d:'11/5'},
+   {t:'이름 확정: 알아서홍보 (by 조차장)', d:'11/14', m:'아내가 지어 준 이름'},
+   {t:'네이버 엑스퍼트 승인', d:'11/24', m:'1:1 상담 30분 상품'},
+   {t:'세팅·시연 사례 8곳', d:'11/28', m:'간호학원 · 상담 · 코칭 · 매장 등 (대전 · 세종)'},
+   {t:'온라인 문의로 첫 계약', d:'지금은 소개로만', lock:1}
+ ]},
+ {id:'money', pos:7, c:'var(--c-money)', ic:'₩', name:'수익화·출판', line:'유료 글 · 전자책 · 아마존 KDP', nodes:[
+   {t:'쿠팡 파트너스 · 토스 쉐어링크 · 미디엄 가입', d:'10/21'},
+   {t:'네이버 프리미엄콘텐츠 유료 채널 운영', d:'10/24', m:'단건 4,900원 · 월 구독 4,900원'},
+   {t:'크몽 전자책 제출', d:'10/27', m:'블로그+스레드 자동 운영 설계서'},
+   {t:'아마존 KDP 계정 · 세금 · 페이오니어 정산 완료', d:'11/18'},
+   {t:'네이버 애드포스트 승인, 블로그 광고 시작', d:'12/2', m:'본문 광고까지 모든 위치 켜짐'},
+   {t:'구글 애드센스 승인 (영문 블로거)', d:'검토 중', lock:1},
+   {t:'네이버 인플루언서 선정 (IT테크)', d:'12/17 전후 결과', lock:1},
+   {t:'영문 전자책 1편 출간', d:'원고 진행 중', lock:1}
+ ]}
+];
+const CH = [
+ {k:'네이버 클립', v:5263, d:'11/27', c:'var(--c-sns)', f:'대부분 맞팔'},
+ {k:'틱톡', v:2970, d:'11/27', c:'var(--c-sns)', f:'대부분 맞팔'},
+ {k:'스레드', v:2392, d:'12/3', c:'var(--c-sns)', f:'9/22 0명에서 시작'},
+ {k:'인스타그램', v:1041, d:'11/28', c:'var(--c-sns)'},
+ {k:'블로그 이웃', v:1007, d:'12/3', c:'var(--c-blog)', f:'하루 방문 70명 안팎'},
+ {k:'브런치', v:277, d:'11/27', c:'var(--c-write)', f:'9/29 94명에서'},
+ {k:'요즘IT 구독', v:148, d:'12/1', c:'var(--c-write)', f:'글 조회 누적 3.5만'},
+ {k:'유튜브', v:70, d:'11/27', c:'var(--c-sns)', f:'10/16 42명에서'}
+];
+const LOG = [
+ {m:'4월', tag:'시작', it:['4/13 클로드 코드 첫 설치','AI로 내 일 덜기 실험 시작']},
+ {m:'5~6월', tag:'수련기', quiet:1, it:['밖으로 드러난 기록 없음','혼자 도구를 익힌 시기']},
+ {m:'7월', tag:'데뷔', it:['7/25 오마이뉴스 첫 송고','7/29 요즘IT 첫 글']},
+ {m:'8월', tag:'첫 강의', it:['8/10 요즘IT 글 월간 3위','8/11 첫 입문 교육','8/26 퍼블리 계약']},
+ {m:'9월', tag:'채널 확장', it:['9/15 퍼블리 첫 글','9/19 브런치북 발간','9/22 스레드 시작','9/27 블로그 자동화']},
+ {m:'10월', tag:'폭발 성장', it:['스레드 30일 조회 46.5만','10/20 오마이뉴스 채택','10/24 유료 콘텐츠 운영','클립·틱톡·미디엄·링크드인 개설']},
+ {m:'11월', tag:'사업화', it:['11/3 첫 방문 세팅','11/9 대기업 C사 교육 콘텐츠 선정','11/24 엑스퍼트 승인','11/28 인프런 강의 제출']},
+ {m:'12월', tag:'진행 중', it:['12/1 투비 연재 시작','12/2 애드포스트 승인, 광고 시작','12/3 AI 인용 누적 5.8천','12/3 요즘IT 9번째 글 예정']}
+];
+const map=document.getElementById('map');
+let done=0,total=0;
+B.forEach(b=>{
+  const el=document.createElement('section');
+  el.className='br pos-'+b.pos; el.id='br-'+b.id; el.style.setProperty('--bc',b.c);
+  const got=b.nodes.filter(n=>!n.lock).length; done+=got; total+=b.nodes.length;
+  el.innerHTML='<h2><span class="ic">'+b.ic+'</span>'+b.name+'<span class="lvb">Lv.'+got+'</span></h2><div class="bl">'+b.line+'</div>'+
+   b.nodes.map((n,i)=>'<div class="node'+(n.lock?' lock':'')+'"><div class="dot">'+(n.lock?'?':(i+1))+'</div><div><div class="ttl">'+n.t+'</div><div class="meta">'+n.d+(n.m?' · '+n.m:'')+'</div>'+(n.n?'<span class="num">'+n.n+'</span>':'')+'</div></div>').join('');
+  map.appendChild(el);
+});
+document.getElementById('xpbar').style.width=Math.round(done/total*100)+'%';
+document.getElementById('xpt').textContent='업적 '+done+' / '+total+' 달성 · 다음 퀘스트 '+(total-done)+'개';
+const sum=CH.reduce((a,c)=>a+c.v,0);
+document.getElementById('stats').innerHTML=[
+ ['Lv.9','4월부터 9개월째'],[done+'개','달성한 업적'],[sum.toLocaleString(),'채널 합계 (겹침 포함)'],['8곳','세팅·시연 사례'],['5개','글 쓰는 매체']
+].map(s=>'<div class="stat"><b>'+s[0]+'</b><span>'+s[1]+'</span></div>').join('');
+const max=Math.max(...CH.map(c=>c.v));
+document.getElementById('bars').innerHTML=CH.map(c=>'<div class="bar"><div>'+c.k+'</div><div class="tr"><i style="width:'+Math.max(2,c.v/max*100)+'%;background:'+c.c+'"></i></div><div class="v">'+c.v.toLocaleString()+'</div><div class="f">'+c.d+' 기준'+(c.f?' · '+c.f:'')+'</div></div>').join('');
+document.getElementById('log').innerHTML=LOG.map(l=>'<div class="mon'+(l.quiet?' quiet':'')+'"><div class="m">'+l.m+'<small>'+l.tag+'</small></div><ul>'+l.it.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>').join('');
+function draw(){
+  const svg=document.getElementById('links'); const r=map.getBoundingClientRect(); const core=document.getElementById('core').getBoundingClientRect();
+  if(getComputedStyle(svg).display==='none') return;
+  svg.setAttribute('viewBox','0 0 '+r.width+' '+r.height);
+  const cx=core.left+core.width/2-r.left, cy=core.top+core.height/2-r.top;
+  svg.innerHTML=B.map(b=>{const e=document.getElementById('br-'+b.id).getBoundingClientRect();
+    const x=Math.min(Math.max(cx,e.left-r.left+20),e.right-r.left-20); const y=e.bottom-r.top<cy? e.bottom-r.top : (e.top-r.top>cy? e.top-r.top : e.top-r.top+e.height/2);
+    const ex= (y===e.top-r.top+e.height/2)? (e.right-r.left<cx? e.right-r.left : e.left-r.left) : x;
+    return '<path d="M'+cx+' '+cy+' L'+ex+' '+y+'" stroke="'+getComputedStyle(document.documentElement).getPropertyValue(b.c.slice(4,-1)).trim()+'" stroke-width="2.5" stroke-dasharray="6 6" opacity=".7" fill="none"/><circle cx="'+ex+'" cy="'+y+'" r="5" fill="'+getComputedStyle(document.documentElement).getPropertyValue(b.c.slice(4,-1)).trim()+'"/>';}).join('');
+}
+window.addEventListener('resize',draw); window.addEventListener('load',draw); setTimeout(draw,300);
+</script>
+</body>
+</html>
