@@ -282,7 +282,7 @@ body{word-break:keep-all;overflow-wrap:anywhere}
 <body>
 <header class="topnav"><div class="container topnav-in">
   <a href="#top" class="t-headline1 c-strong" style="text-decoration:none;display:inline-flex;align-items:baseline;gap:8px"><span class="logo-en">Cho</span>조현규</a>
-  <nav class="nav-links t-label1 c-2"><a href="#how">AI 과외</a><a href="#promise">약속</a><a href="#price">요금</a><a href="#cases">세팅 사례</a><a href="#faq">묻고 답하기</a><a href="#publish">출간·기고</a><a href="#contact">연락</a></nav>
+  <nav class="nav-links t-label1 c-2"><a href="#how">AI 과외</a><a href="#promise">약속</a><a href="#price">요금</a><a href="#cases">세팅 사례</a><a href="#faq">묻고 답하기</a><a href="#lecture">강의</a><a href="#publish">출간·기고</a><a href="#contact">연락</a></nav>
   <button class="btn btn-s btn-outlined-assistive" id="themeBtn">밝게</button>
 </div></header>
 
@@ -367,7 +367,7 @@ body{word-break:keep-all;overflow-wrap:anywhere}
     </div>
   </div></section>
 
-  <section id="lecture" hidden data-open="회사 겸직 서면 승인 뒤 hidden 지우기"><div class="container">
+  <section id="lecture"><div class="container">
     <div class="shead shead-l"><h2>기관·기업 강의 문의</h2><p class="t-body1 c-2">여럿이 함께 배우는 자리도 편안하게. 1단계 눈높이로, 그날 바로 손에 익게 합니다.</p></div>
     <div class="patience" id="lectureList"></div>
     <div class="box" style="margin-top:12px"><div class="t-headline1 c-strong" style="margin-bottom:6px">문의하실 때 알려 주시면 좋아요</div><div class="t-body2r c-2">기관·회사 이름, 참석 인원, 희망 날짜와 시간, 참석하시는 분들의 AI 경험 정도, 노트북 지참 가능 여부. 강의료는 인원과 시간에 맞춰 안내해 드려요.</div>
@@ -397,7 +397,7 @@ body{word-break:keep-all;overflow-wrap:anywhere}
   </div></section>
 
   <section id="contact"><div class="container">
-    <div class="shead shead-l"><h2>채널과 연락</h2><p class="t-body1 c-2">AI 과외, 출간·기고 제안은 문의 폼으로 편하게 남겨 주세요. 도와드린 분이 해내는 모습이 제일 신나는 사람, 함께 잘되고 싶습니다.</p></div>
+    <div class="shead shead-l"><h2>채널과 연락</h2><p class="t-body1 c-2">AI 과외, 강의, 출간·기고 제안은 문의 폼으로 편하게 남겨 주세요. 도와드린 분이 해내는 모습이 제일 신나는 사람, 함께 잘되고 싶습니다.</p></div>
     <div class="channels" id="channelList"></div>
   </div></section>
 </main>
@@ -444,8 +444,7 @@ const DATA = {
   ],
   lectures: [
     { title: '90분 입문 특강', desc: 'AI가 처음인 분들이 "이 정도면 나도 하겠다"로 나가는 자리. 홍보 글 초안을 그 자리에서 함께 만들어 봅니다.' },
-    { title: '3시간 실습 워크숍', desc: '노트북을 가져와 각자 블로그·SNS 홍보 흐름을 직접 세팅합니다. 막히는 분은 옆에서 바로 도와드려요.' },
-    { title: '4주 과정', desc: '주 1회 함께 배우고, 사이사이 질문은 편하게. 4주 뒤 각자 한 달 숫자를 보며 마무리합니다.' }
+    { title: '3시간 실습 워크숍', desc: '노트북을 가져와 각자 블로그·SNS 홍보 흐름을 직접 세팅합니다. 막히는 분은 옆에서 바로 도와드려요.' }
   ],
   publish: [
     { title: '쓰는 주제', desc: '코딩을 모르는 직장인·사장님이 AI로 일을 덜어 낸 현장 이야기, 사업관리 현장의 일하는 법, 가족과 성장 에세이.' },
