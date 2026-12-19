@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>알아서홍보 AI 과외 · 조현규(조차장)</title>
-<meta name="description" content="옆자리 선생님께 묻듯 편하게 배우는 1:1 AI 과외. 블로그·스레드 홍보 자동화를 함께 세팅하고, 끝난 뒤에도 궁금한 건 언제든 물어보세요. 기본 2시간 30만 원.">
+<meta name="description" content="옆자리 선생님께 묻듯 편하게 배우는 1:1 AI 과외. 블로그·SNS(인스타·스레드) 홍보 자동화를 함께 세팅하고, 끝난 뒤에도 궁금한 건 언제든 물어보세요. 기본 2시간 30만 원.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Sarina&display=swap">
@@ -269,12 +269,18 @@ body{word-break:keep-all;overflow-wrap:anywhere}
 .closing .cta{justify-content:center}
 @media (max-width:991px){.steps{grid-template-columns:repeat(2,1fr)}.prices{grid-template-columns:1fr}.quotes,.patience{grid-template-columns:1fr}}
 @media (max-width:767px){.worries,.steps{grid-template-columns:1fr}.soft{padding:20px}.price .amount{font-size:28px;line-height:36px}.closing{padding:40px 16px}}
+.proof-row{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center;margin-top:12px}
+.amount-big{font-size:40px;line-height:50px;font-weight:700;color:var(--fg-strong);letter-spacing:-.02em;margin:4px 0}
+.c-accent{color:var(--color-text-accent)!important}
+.proof-arrow{font-size:28px;color:var(--fg-3)}
+.proof a{color:var(--color-text-accent)}
+@media (max-width:767px){.proof-row{grid-template-columns:1fr;gap:8px}.proof-arrow{transform:rotate(90deg);width:fit-content}.amount-big{font-size:32px;line-height:40px}}
 </style>
 </head>
 <body>
 <header class="topnav"><div class="container topnav-in">
   <a href="#top" class="t-headline1 c-strong" style="text-decoration:none;display:inline-flex;align-items:baseline;gap:8px"><span class="logo-en">Cho</span>조현규</a>
-  <nav class="nav-links t-label1 c-2"><a href="#how">AI 과외</a><a href="#price">요금</a><a href="#cases">세팅 사례</a><a href="#faq">묻고 답하기</a><a href="#writing">글</a><a href="#contact">연락</a></nav>
+  <nav class="nav-links t-label1 c-2"><a href="#how">AI 과외</a><a href="#promise">약속</a><a href="#price">요금</a><a href="#cases">세팅 사례</a><a href="#faq">묻고 답하기</a><a href="#writing">글</a><a href="#contact">연락</a></nav>
   <button class="btn btn-s btn-outlined-assistive" id="themeBtn">밝게</button>
 </div></header>
 
@@ -290,7 +296,7 @@ body{word-break:keep-all;overflow-wrap:anywhere}
     </div>
     <div class="facts" id="facts"></div>
   </div>
-  <div class="container banner-wrap"><a class="brand-banner" href="https://litt.ly/ai_workdiet" target="_blank" rel="noopener"><img src="brand/alaseo-hongbo-banner.jpg" alt="알아서홍보 by 조차장 · 블로그·스레드 홍보, 매일 알아서 올라가게 · 무료 상담 신청"></a></div>
+  <div class="container banner-wrap"><a class="brand-banner" href="https://litt.ly/ai_workdiet" target="_blank" rel="noopener"><img src="brand/alaseo-hongbo-banner.jpg?v=20261219" alt="알아서홍보 by 조차장 · 블로그·SNS(인스타·스레드) 홍보, 매일 알아서 · 대전·세종 방문 · 무료 상담 신청"></a></div>
 
   <section id="worry"><div class="container">
     <div class="shead shead-l"><h2>혹시 이런 마음이신가요?</h2></div>
@@ -301,6 +307,20 @@ body{word-break:keep-all;overflow-wrap:anywhere}
   <section id="how"><div class="container">
     <div class="shead shead-l"><h2>AI 과외는 이렇게 흘러가요</h2><p class="t-body1 c-2">상담 선생님과 이야기하듯, 먼저 듣고 천천히 함께 갑니다.</p></div>
     <div class="steps" id="stepList"></div>
+  </div></section>
+
+  <section id="promise"><div class="container">
+    <div class="shead shead-l"><h2>조차장의 약속</h2><p class="t-body1 c-2">함께 성장해요. 인연이 되는 순간, 끝까지 함께합니다.</p></div>
+    <div class="patience" id="promiseList"></div>
+    <div class="box proof" style="margin-top:12px">
+      <div class="badges"><span class="badge badge-s badge-brand">숫자로 보면</span></div>
+      <div class="proof-row">
+        <div><div class="t-label1 c-3">예전 방식 · 외주로 맡길 때</div><div class="amount-big">2~4주</div><div class="t-label1 c-2">소상공인·1인 홈페이지 보통 제작 기간</div></div>
+        <div class="proof-arrow" aria-hidden="true">→</div>
+        <div><div class="t-label1 c-3">지금 · AI와 함께할 때</div><div class="amount-big c-accent">20분 안쪽</div><div class="t-label1 c-2">앉은 자리에서 한 장짜리 홈페이지 완성</div></div>
+      </div>
+      <p class="t-caption1 c-3" style="margin:12px 0 0">근거: 외주 기간은 업체 공개 기준(<a href="https://playw.work/blog/homepage-production-timeline-2026" target="_blank" rel="noopener">PLAYW, 2026</a>: 소규모 홈페이지 2~4주). 해외 제작사 300여 곳 조사에서도 71%가 기초 사이트를 2~4주로 답했어요(<a href="https://bknddevelopment.com/marketing/how-long-does-it-take-to-build-a-website" target="_blank" rel="noopener">GoodFirms 조사, BKND 정리</a>). 외주 기간은 자료·시안 확인을 기다리는 시간까지 넣은 달력 기준이고, 20분은 조차장이 직접 만들어 본 기준이라 내용과 자료에 따라 달라질 수 있어요.</p>
+    </div>
   </div></section>
 
   <section id="price"><div class="container">
@@ -368,9 +388,9 @@ body{word-break:keep-all;overflow-wrap:anywhere}
 const DATA = {
   updated: '2026-12-19',
   hero: {
-    eyebrow: '알아서홍보 by 조차장 · 1:1 AI 과외',
+    eyebrow: '알아서홍보 by 조차장 · 블로그·SNS 홍보 1:1 AI 과외',
     title: 'AI, 옆자리 선생님께 묻듯 편하게 물어보세요',
-    lead: '블로그와 스레드 홍보가 매일 알아서 올라가도록, 찾아가서 함께 세팅해 드리는 AI 과외입니다. 어려운 말 없이 지금 계신 단계에서 천천히 시작하고, 끝난 뒤에도 궁금한 건 언제든 대화하듯 물어보시면 됩니다.',
+    lead: '블로그와 SNS(인스타·스레드) 홍보가 매일 알아서 올라가도록, 찾아가서 함께 세팅해 드리는 AI 과외입니다. 어려운 말 없이 지금 계신 단계에서 천천히 시작하고, 끝난 뒤에도 궁금한 건 언제든 대화하듯 물어보시면 됩니다.',
     cta: { label: '편하게 문의하기', url: 'https://litt.ly/ai_workdiet' }
   },
   facts: [
@@ -391,6 +411,11 @@ const DATA = {
     { title: '시안을 먼저 보내 드려요', desc: '들은 이야기로 블로그 대문과 방향을 미리 만들어 보내 드리고, 마음에 드시는지 확인한 뒤에 만납니다.' },
     { title: '세팅 당일, 2시간 과외', desc: '옆에 앉아 같은 화면을 보며 함께 세팅합니다. 모르는 건 그 자리에서 몇 번이고 다시 물어보셔도 돼요.' },
     { title: '그다음부터가 진짜예요', desc: '세팅이 끝나도 혼자 두지 않습니다. 쓰다가 막히거나 궁금한 게 생기면 언제든 물어보세요. 피드백과 AS를 자유롭게, 꼼꼼히 챙겨 드립니다.', after: true }
+  ],
+  promises: [
+    { title: '물고기 대신, 잡는 법을 알려 드려요', desc: '대신 해 드리고 끝내지 않습니다. 과외가 끝나면 사장님이 직접 AI에게 말로 시키고 고칠 수 있도록, 손에 익을 때까지 같이 합니다.' },
+    { title: '함께 성장해요', desc: '세팅한 날이 끝이 아니라 시작이에요. 글이 쌓이고 숫자가 자라는 과정을 옆에서 같이 보고, 다음 걸음을 함께 고민합니다.' },
+    { title: '인연이 되면 끝까지 함께해요', desc: '쓰다가 막히면 언제든 물어보세요. 피드백과 AS는 자유롭게, 꼼꼼히 챙겨 드립니다.' }
   ],
   prices: [
     { main: true, tag: '기본 과외', title: '2시간', amount: '30만 원', unit: '1회', items: ['과외 전 편한 대화와 시안 미리 보내 드리기', '세팅 당일 2시간 1:1 과외', '블로그·스레드 홍보 자동화 세팅', '세팅 뒤 피드백과 AS 자유롭게'] },
@@ -474,6 +499,7 @@ $('facts').innerHTML = DATA.facts.map(f => `<div class="box"><span class="t-titl
 $('worryList').innerHTML = DATA.worries.map((w,i) => `<div class="box worry"><span class="dot">${i+1}</span><span class="t-body1r c-strong">${esc(w)}</span></div>`).join('');
 $('worryAnswer').textContent = DATA.worryAnswer;
 $('stepList').innerHTML = DATA.steps.map((s,i) => `<div class="box step${s.after ? ' after' : ''}"><span class="num">${i+1}</span><div class="t-headline1 c-strong">${esc(s.title)}</div><div class="t-body2r c-2">${esc(s.desc)}</div></div>`).join('');
+$('promiseList').innerHTML = DATA.promises.map(p => `<div class="box"><div class="t-headline1 c-strong" style="margin-bottom:8px">${esc(p.title)}</div><div class="t-body2r c-2">${esc(p.desc)}</div></div>`).join('');
 $('priceList').innerHTML = DATA.prices.map(p => `<div class="box price${p.main ? ' main' : ''}"><div class="badges"><span class="badge badge-s ${p.main ? 'badge-brand' : 'badge-neutral'}">${esc(p.tag)}</span></div><div class="t-headline1 c-2">${esc(p.title)}</div><div class="amount">${esc(p.amount)}${p.unit ? '<small>'+esc(p.unit)+'</small>' : ''}</div><ul>${p.items.map(x => '<li>'+esc(x)+'</li>').join('')}</ul></div>`).join('');
 $('priceNote').textContent = DATA.priceNote;
 $('patienceList').innerHTML = DATA.patience.map(p => `<div class="box"><div class="t-headline1 c-strong" style="margin-bottom:8px">${esc(p.title)}</div><div class="t-body2r c-2">${esc(p.desc)}</div></div>`).join('');
