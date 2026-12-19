@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무료 홍보 셀프 점검표 10문항 · 알아서홍보 by 조차장</title>
+<meta name="description" content="자영업자·프리랜서·1인 선생님을 위한 블로그·SNS 홍보 셀프 점검표. 10문항 체크하고 바로 해 볼 일까지 확인하세요. 무료.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1EKR5MZLEY"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1EKR5MZLEY');</script>
+<style>
+:root{--bg:#F7F2E8;--card:#FFFDF8;--muted:#EFE7D8;--fg:#2E2620;--fg2:#6B5E54;--fg3:#9A8D80;--line:#E8DECD;--navy:#2C3A5A;--mint:#4FB393;--mintbg:#DDEFE7;--mintfg:#2F7D66}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Pretendard",-apple-system,"Malgun Gothic",sans-serif;font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--mintfg)}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--fg2)}
+.top a{text-decoration:none;color:var(--fg2)}
+.badge{display:inline-block;background:var(--mintbg);color:var(--mintfg);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+h1{font-size:30px;line-height:1.35;margin:16px 0 8px;letter-spacing:-.02em}
+.lead{color:var(--fg2);margin:0 0 24px}
+.q{display:flex;gap:14px;align-items:flex-start;background:var(--card);border-radius:18px;padding:16px 18px;margin-bottom:10px;cursor:pointer;box-shadow:0 1px 0 rgba(46,38,32,.04),0 8px 24px -16px rgba(46,38,32,.2);transition:box-shadow .15s}
+.q input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--mint);flex:0 0 22px}
+.q.on{box-shadow:inset 0 0 0 2px var(--mint)}
+.q .n{color:var(--fg3);font-weight:700;margin-right:4px}
+.result{margin-top:24px;background:var(--mintbg);border-radius:22px;padding:22px 24px}
+.score{font-size:36px;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.result h2{font-size:20px;margin:6px 0 8px}
+.result p{margin:0 0 8px;color:var(--fg)}
+.tips{margin:12px 0 0;padding-left:18px}
+.tips li{margin-bottom:8px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--navy);color:#fff}
+.btn.o{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)}
+.note{margin-top:28px;font-size:13px;color:var(--fg3)}
+.heart{margin-top:28px;background:var(--card);border-radius:18px;padding:18px 20px;color:var(--fg2)}
+@media print{.btns,.top{display:none}body{background:#fff}.q{box-shadow:none;border:1px solid #ddd;break-inside:avoid}}
+@media (max-width:600px){h1{font-size:25px}.result{padding:18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a href="../">← 알아서홍보 홈으로</a><span>알아서홍보 by 조차장</span></div>
+  <span class="badge" style="margin-top:20px">무료 · 1분이면 끝나요</span>
+  <h1>내 홍보, 지금 어디쯤일까?<br>셀프 점검표 10문항</h1>
+  <p class="lead">자영업자, 프리랜서, 1인 선생님을 위한 점검표예요. 맞는 것만 편하게 눌러 보세요. 점수보다 "다음에 해 볼 한 가지"를 찾는 게 목적이에요.</p>
+  <div id="qs"></div>
+  <div class="result" id="result">
+    <div class="score"><span id="sc">0</span> / 10</div>
+    <h2 id="rt"></h2>
+    <p id="rd"></p>
+    <ul class="tips" id="tips"></ul>
+    <div class="btns">
+      <a class="btn p" href="https://litt.ly/ai_workdiet" target="_blank" rel="noopener">결과 들고 편하게 물어보기</a>
+      <button class="btn o" id="copyBtn" type="button">결과 복사하기</button>
+      <button class="btn o" type="button" onclick="window.print()">인쇄·PDF로 저장</button>
+    </div>
+  </div>
+  <div class="heart">도와드린 분이 신나게 새 길을 열고 해내는 모습을 볼 때가 저는 제일 신나요. 이 점검표가 그 첫걸음이 되면 좋겠습니다. 함께 잘돼요. <b>조차장</b></div>
+  <p class="note">누르신 내용은 이 화면에만 남고 어디에도 저장되지 않아요. 결과를 복사해 문의에 붙여 주시면 맞춤으로 답해 드려요.</p>
+</div>
+<script>
+const ITEMS = [["첫 화면만 봐도 무슨 일을 하는지 3초 안에 알 수 있어요.","블로그 대문이나 SNS 소개 첫 줄에 \"누구에게 무엇을\"을 한 문장으로 넣어 보세요. 예: \"대전에서 마음이 지친 엄마를 돕는 코치\""],["처음 온 분이 연락하는 방법(전화·카톡·예약)이 첫 화면에 있어요.","연락 방법은 한 곳으로 모으고, 소개 맨 아래에 링크 하나만 두세요. 길이 여러 개면 손님이 헤매요."],["최근 2주 안에 새 글이나 게시물을 올렸어요.","오래 쉬면 처음 온 분이 \"지금도 하시나?\" 하고 돌아가요. 짧은 글 한 편이라도 먼저 올려 보세요."],["글 올리는 요일이 정해져 있어요.","\"월은 한마디, 수는 질문 답, 금은 후기\"처럼 요일 틀을 정하면 글감 고민이 확 줄어요."],["손님이 검색할 말(지역+하는 일)이 글 제목 앞쪽에 들어가요.","예: \"대전 그림책 상담, 아이가 말을 안 할 때\". 손님이 실제로 치는 말을 앞에 두세요."],["후기나 사례를 모아 둔 글(또는 하이라이트)이 있어요.","후기는 흩어져 있으면 안 보여요. \"후기 모음\" 한 곳을 만들고 고정해 두세요."],["글 하나를 블로그·인스타·스레드에 나눠 다시 쓰고 있어요.","한 편을 세 곳에 나눠 쓰면 같은 시간으로 세 배 넓게 닿아요. AI에게 \"스레드용으로 줄여 줘\"라고 부탁하면 돼요."],["글감이 떠오르면 바로 적어 두는 곳이 있어요.","휴대폰 메모 한 곳만 정해 두세요. 쌓인 메모가 한 달 치 글이 됩니다."],["AI에게 글 초안이나 제목을 부탁해 본 적이 있어요.","처음엔 \"이 메모로 블로그 글 초안 써 줘\" 한 문장이면 충분해요. 고치는 건 내 말투로."],["한 달에 한 번 방문자·문의 숫자를 확인해요.","숫자를 보면 무엇이 통했는지 보여요. 달력에 \"숫자 보는 날\"을 하나 정해 두세요."]];
+const qs = document.getElementById('qs');
+qs.innerHTML = ITEMS.map((it,i)=>'<label class="q" id="q'+i+'"><input type="checkbox" data-i="'+i+'"><span><span class="n">'+(i+1)+'.</span>'+it[0]+'</span></label>').join('');
+function update(){
+  const boxes=[...qs.querySelectorAll('input')]; const on=boxes.filter(b=>b.checked).length;
+  boxes.forEach(b=>document.getElementById('q'+b.dataset.i).classList.toggle('on',b.checked));
+  document.getElementById('sc').textContent=on;
+  let t,d;
+  if(on<=3){t='지금이 시작하기 가장 좋은 때예요';d='걱정 마세요. 저도 여기서 시작했어요. 아래 중 딱 하나만 골라 이번 주에 해 보세요.';}
+  else if(on<=7){t='기본은 갖추셨어요. 이제 매일 굴러가게 할 차례';d='빈칸 몇 개만 채우면 손님이 찾아오는 길이 훨씬 또렷해져요.';}
+  else {t='잘하고 계세요. 이제 시간만 덜어 내면 돼요';d='여기서부터는 AI에게 맡길 부분을 정해서, 같은 결과를 더 적은 시간에 내는 게 핵심이에요.';}
+  document.getElementById('rt').textContent=t; document.getElementById('rd').textContent=d;
+  const miss=boxes.filter(b=>!b.checked).slice(0,3).map(b=>ITEMS[b.dataset.i][1]);
+  document.getElementById('tips').innerHTML = miss.length ? miss.map(m=>'<li>'+m+'</li>').join('') : '<li>모든 칸을 채우셨어요. 다음은 "같은 일을 더 적은 시간에"입니다.</li>';
+}
+qs.addEventListener('change',update); update();
+document.getElementById('copyBtn').onclick=()=>{
+  const boxes=[...qs.querySelectorAll('input')];
+  const txt='[홍보 셀프 점검표 결과] '+boxes.filter(b=>b.checked).length+'/10\n못 한 것: '+boxes.filter(b=>!b.checked).map(b=>(+b.dataset.i+1)+'번').join(', ');
+  navigator.clipboard.writeText(txt).then(()=>{document.getElementById('copyBtn').textContent='복사했어요';});
+};
+</script>
+</body>
+</html>
