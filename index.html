@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>조현규 · 비개발자의 AI 일 덜기</title>
-<meta name="description" content="공공 IT 15년차 사업관리자 조현규(아이엠조차장)의 글, 강의, AI 자동화 세팅 포트폴리오">
+<title>알아서홍보 AI 과외 · 조현규(조차장)</title>
+<meta name="description" content="옆자리 선생님께 묻듯 편하게 배우는 1:1 AI 과외. 블로그·스레드 홍보 자동화를 함께 세팅하고, 끝난 뒤에도 궁금한 건 언제든 물어보세요. 기본 2시간 30만 원.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Sarina&display=swap">
@@ -234,28 +234,107 @@ html[data-theme="light"] .logo-en{color:#2F7D66}
 .brand-banner:hover{transform:translateY(-2px)}
 .brand-banner img{width:100%;display:block}
 @media (max-width:767px){.hero-art{position:static;display:block;width:150px;height:150px;margin:0 0 20px;box-shadow:0 0 0 5px #FFFDF8,0 0 0 7px #4FB393}.hero h1,.hero .lead{max-width:none!important}.banner-wrap{padding-bottom:40px}}
+
+/* ===== AI 과외 (2026-12-19 대표 "심리상담 선생님처럼 편안한 느낌") ===== */
+body{word-break:keep-all;overflow-wrap:anywhere}
+.soft{background:var(--color-accent-muted);border-radius:24px;padding:24px 28px;color:var(--fg)}
+.soft p{margin:0}
+.worries{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:20px}
+.worry{display:flex;gap:12px;align-items:flex-start}
+.worry .dot{flex:0 0 28px;height:28px;border-radius:50%;background:var(--color-accent-muted);color:var(--color-text-accent);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:st}
+.step{display:flex;flex-direction:column;gap:8px}
+.step .num{width:36px;height:36px;border-radius:50%;background:var(--brand);color:var(--color-background-body);display:flex;align-items:center;justify-content:center;font-weight:700}
+.step.after{box-shadow:inset 0 0 0 2px #4FB393,0 8px 24px -12px rgba(46,38,32,.18)!important}
+.prices{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:12px}
+.price{display:flex;flex-direction:column;gap:10px}
+.price .amount{font-size:32px;line-height:40px;font-weight:700;color:var(--fg-strong);letter-spacing:-.02em}
+.price .amount small{font-size:15px;font-weight:500;color:var(--fg-3);margin-left:4px}
+.price ul{margin:4px 0 0;padding-left:18px;color:var(--fg-2);font-size:15px;line-height:24px}
+.price.main{box-shadow:inset 0 0 0 2px var(--brand),0 8px 24px -12px rgba(46,38,32,.18)!important}
+.price-note{margin-top:16px}
+.patience{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.quote{display:flex;flex-direction:column;gap:12px}
+.quote blockquote{margin:0;font-size:17px;line-height:28px;color:var(--fg-strong)}
+.quote blockquote::before{content:"“";display:block;font-size:40px;line-height:24px;color:#4FB393;font-family:Georgia,serif}
+.faq details{background:var(--elevated);border-radius:16px;padding:18px 22px;box-shadow:0 1px 0 rgba(46,38,32,.04),0 8px 24px -16px rgba(46,38,32,.18)}
+.faq details + details{margin-top:10px}
+.faq summary{cursor:pointer;font-weight:600;font-size:17px;line-height:26px;color:var(--fg-strong);list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--color-text-accent);font-weight:700}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:10px 0 0;color:var(--fg-2);font-size:15px;line-height:25px}
+.closing{text-align:center;padding:56px 24px}
+.closing .cta{justify-content:center}
+@media (max-width:991px){.steps{grid-template-columns:repeat(2,1fr)}.prices{grid-template-columns:1fr}.quotes,.patience{grid-template-columns:1fr}}
+@media (max-width:767px){.worries,.steps{grid-template-columns:1fr}.soft{padding:20px}.price .amount{font-size:28px;line-height:36px}.closing{padding:40px 16px}}
 </style>
 </head>
 <body>
 <header class="topnav"><div class="container topnav-in">
   <a href="#top" class="t-headline1 c-strong" style="text-decoration:none;display:inline-flex;align-items:baseline;gap:8px"><span class="logo-en">Cho</span>조현규</a>
-  <nav class="nav-links t-label1 c-2"><a href="#writing">글</a><a href="#talks">강의</a><a href="#cases">세팅 사례</a><a href="#tools">만든 도구</a><a href="#contact">연락</a></nav>
+  <nav class="nav-links t-label1 c-2"><a href="#how">AI 과외</a><a href="#price">요금</a><a href="#cases">세팅 사례</a><a href="#faq">묻고 답하기</a><a href="#writing">글</a><a href="#contact">연락</a></nav>
   <button class="btn btn-s btn-outlined-assistive" id="themeBtn">밝게</button>
 </div></header>
 
 <main id="top">
   <div class="container hero">
-    <img class="hero-art" src="brand/jochajang-hello.jpg" alt="엄지척하는 조차장 캐릭터" width="320" height="320">
+    <img class="hero-art" src="brand/jochajang-hello.jpg" alt="반갑게 인사하는 조차장 캐릭터" width="320" height="320">
     <span class="badge badge-m badge-brand" id="heroEyebrow"></span>
     <h1 class="t-display2 c-strong" id="heroTitle" style="margin:20px 0 0;max-width:760px"></h1>
     <p class="lead t-headline1 w-r c-2" id="heroLead"></p>
     <div class="cta">
       <a class="btn btn-l btn-solid-primary" id="ctaPrimary" target="_blank" rel="noopener"></a>
-      <a class="btn btn-l btn-outlined-assistive" href="#writing">쓴 글 보기</a>
+      <a class="btn btn-l btn-outlined-assistive" href="#price">과외 요금 보기</a>
     </div>
     <div class="facts" id="facts"></div>
   </div>
   <div class="container banner-wrap"><a class="brand-banner" href="https://litt.ly/ai_workdiet" target="_blank" rel="noopener"><img src="brand/alaseo-hongbo-banner.jpg" alt="알아서홍보 by 조차장 · 블로그·스레드 홍보, 매일 알아서 올라가게 · 무료 상담 신청"></a></div>
+
+  <section id="worry"><div class="container">
+    <div class="shead shead-l"><h2>혹시 이런 마음이신가요?</h2></div>
+    <div class="worries" id="worryList"></div>
+    <div class="soft"><p class="t-body1r" id="worryAnswer"></p></div>
+  </div></section>
+
+  <section id="how"><div class="container">
+    <div class="shead shead-l"><h2>AI 과외는 이렇게 흘러가요</h2><p class="t-body1 c-2">상담 선생님과 이야기하듯, 먼저 듣고 천천히 함께 갑니다.</p></div>
+    <div class="steps" id="stepList"></div>
+  </div></section>
+
+  <section id="price"><div class="container">
+    <div class="shead shead-l"><h2>과외 요금</h2><p class="t-body1 c-2">한 번 세팅하고 끝이 아니라, 그다음까지 챙기는 값입니다.</p></div>
+    <div class="prices" id="priceList"></div>
+    <p class="price-note t-label1 c-3" id="priceNote"></p>
+  </div></section>
+
+  <section id="patience"><div class="container">
+    <div class="shead shead-l"><h2>천천히, 그래도 꾸준히</h2><p class="t-body1 c-2">시작하기 전에 꼭 말씀드리는 세 가지예요.</p></div>
+    <div class="patience" id="patienceList"></div>
+  </div></section>
+
+  <section id="voices"><div class="container">
+    <div class="shead shead-l"><h2>먼저 해 보신 분들의 이야기</h2></div>
+    <div class="quotes" id="quoteList"></div>
+    <p class="case-note t-caption1 c-3">본인 동의를 받아 싣습니다. 결과는 쌓인 글의 양과 꾸준함에 따라 사람마다 달라요.</p>
+  </div></section>
+
+  <section id="cases"><div class="container">
+    <div class="shead shead-l"><h2>함께 세팅한 곳들</h2><p class="t-body1 c-2">찾아가서 블로그와 스레드 홍보가 알아서 굴러가도록 함께 세팅했습니다.</p></div>
+    <div class="grid" id="caseList"></div>
+    <p class="case-note t-caption1 c-3">사례는 본인 동의를 받아 게시합니다. 사진을 누르면 세팅한 화면을 크게 볼 수 있어요.</p>
+  </div></section>
+
+  <section id="faq" class="faq"><div class="container">
+    <div class="shead shead-l"><h2>편하게 묻고 답하기</h2><p class="t-body1 c-2">문의 전에 많이 물어보시는 것들이에요. 여기 없는 건 그냥 편하게 물어보세요.</p></div>
+    <div id="faqList"></div>
+    <div class="soft closing" style="margin-top:32px">
+      <p class="t-title3 c-strong" style="margin:0 0 8px">궁금한 게 하나라도 있으면, 그냥 물어보세요</p>
+      <p class="t-body1 c-2">상담처럼 편하게 이야기 나누는 것부터 시작합니다.</p>
+      <div class="cta"><a class="btn btn-l btn-solid-primary" id="ctaBottom" target="_blank" rel="noopener"></a></div>
+    </div>
+  </div></section>
 
   <section id="writing"><div class="container">
     <div class="shead shead-l"><h2>글</h2><p class="t-body1 c-2">현장에서 직접 해 본 것만 씁니다. 코딩을 몰라도 따라 할 수 있게.</p></div>
@@ -267,19 +346,13 @@ html[data-theme="light"] .logo-en{color:#2F7D66}
     <div id="talkList"></div>
   </div></section>
 
-  <section id="cases"><div class="container">
-    <div class="shead shead-l"><h2>알아서홍보 · 찾아가는 AI 홍보 자동화 세팅</h2><p class="t-body1 c-2">직접 찾아가 블로그와 스레드 홍보가 알아서 굴러가도록 세팅해 드립니다.</p></div>
-    <div class="grid" id="caseList"></div>
-    <p class="case-note t-caption1 c-3">사례는 본인 동의를 받아 게시합니다. 사진을 누르면 세팅한 화면을 크게 볼 수 있어요.</p>
-  </div></section>
-
   <section id="tools"><div class="container">
     <div class="shead shead-l"><h2>만든 도구</h2><p class="t-body1 c-2">귀찮고, 단순한데 양이 많고, "이런 것까지 내가 해야 해?" 싶은 일은 도구로 만듭니다.</p></div>
     <div class="grid" id="toolList"></div>
   </div></section>
 
   <section id="contact"><div class="container">
-    <div class="shead shead-l"><h2>채널과 연락</h2><p class="t-body1 c-2">강의, 기고, 세팅 문의는 리틀리 문의 폼으로 받습니다.</p></div>
+    <div class="shead shead-l"><h2>채널과 연락</h2><p class="t-body1 c-2">AI 과외, 강의, 기고 문의는 리틀리 문의 폼으로 편하게 남겨 주세요.</p></div>
     <div class="channels" id="channelList"></div>
   </div></section>
 </main>
@@ -293,18 +366,54 @@ html[data-theme="light"] .logo-en{color:#2F7D66}
    - 〔확인〕이 붙은 칸은 공개 전에 사실을 확인하고 지우세요.
    ===================================================================== */
 const DATA = {
-  updated: '2026-11-28',
+  updated: '2026-12-19',
   hero: {
-    eyebrow: '알아서홍보 by 조차장 · 블로그·스레드 홍보 자동화',
-    title: '양이 아니라 부하를 덜어내는 AI 활용을 씁니다',
-    lead: '공공 IT 15년차, 그중 사업관리 12년. 코딩은 모르지만 AI로 내 일을 덜어낸 과정을 글로 쓰고, 강의하고, 필요한 분께 직접 세팅해 드립니다.',
-    cta: { label: '알아서홍보 무료 상담', url: 'https://litt.ly/ai_workdiet' }
+    eyebrow: '알아서홍보 by 조차장 · 1:1 AI 과외',
+    title: 'AI, 옆자리 선생님께 묻듯 편하게 물어보세요',
+    lead: '블로그와 스레드 홍보가 매일 알아서 올라가도록, 찾아가서 함께 세팅해 드리는 AI 과외입니다. 어려운 말 없이 지금 계신 단계에서 천천히 시작하고, 끝난 뒤에도 궁금한 건 언제든 대화하듯 물어보시면 됩니다.',
+    cta: { label: '편하게 문의하기', url: 'https://litt.ly/ai_workdiet' }
   },
   facts: [
-    { value: '15년차', label: '공공 IT 현장' },
-    { value: '12년', label: '사업관리' },
-    { value: '5개 매체', label: '요즘IT·퍼블리·브런치·오마이뉴스·미디엄' },
-    { value: '8곳', label: '찾아가는 자동화 세팅' }
+    { value: '2시간 30만 원', label: '기본 과외 (세팅 당일)' },
+    { value: '시간당 10만 원', label: '더 묻고 싶을 때만 추가' },
+    { value: '자유 AS', label: '세팅 뒤 피드백은 언제든' },
+    { value: '8곳', label: '함께 세팅한 곳' }
+  ],
+  worries: [
+    'AI가 좋다는데, 어디서부터 시작해야 할지 모르겠어요.',
+    '블로그는 꾸준히 해야 한다는데, 매일 쓸 시간이 없어요.',
+    '이런 것까지 물어봐도 되나, 괜히 망설여져요.',
+    '한 번 배우고 나면 혼자 남을까 봐 걱정돼요.'
+  ],
+  worryAnswer: '괜찮아요. 저도 코딩을 모르는 1단계에서 시작했습니다. 그래서 한 번에 열 단계를 쏟아 내지 않고, 지금 계신 자리에서 한 걸음씩 같이 갑니다. 숨 차지 않게, 내 속도로요.',
+  steps: [
+    { title: '먼저 편하게 이야기 나눠요', desc: '지금 무엇이 가장 고민인지, 어떻게 되면 좋겠는지 대화로 먼저 듣습니다. 써 두신 글이나 블로그가 있으면 함께 받아 둡니다.' },
+    { title: '시안을 먼저 보내 드려요', desc: '들은 이야기로 블로그 대문과 방향을 미리 만들어 보내 드리고, 마음에 드시는지 확인한 뒤에 만납니다.' },
+    { title: '세팅 당일, 2시간 과외', desc: '옆에 앉아 같은 화면을 보며 함께 세팅합니다. 모르는 건 그 자리에서 몇 번이고 다시 물어보셔도 돼요.' },
+    { title: '그다음부터가 진짜예요', desc: '세팅이 끝나도 혼자 두지 않습니다. 쓰다가 막히거나 궁금한 게 생기면 언제든 물어보세요. 피드백과 AS를 자유롭게, 꼼꼼히 챙겨 드립니다.', after: true }
+  ],
+  prices: [
+    { main: true, tag: '기본 과외', title: '2시간', amount: '30만 원', unit: '1회', items: ['과외 전 편한 대화와 시안 미리 보내 드리기', '세팅 당일 2시간 1:1 과외', '블로그·스레드 홍보 자동화 세팅', '세팅 뒤 피드백과 AS 자유롭게'] },
+    { tag: '더 묻고 싶을 때', title: '추가 1시간', amount: '10만 원', unit: '시간당', items: ['세팅 당일, 2시간으로 부족할 때만', '궁금한 만큼 이어서 질문하고 배우기', '늘리기 전에 꼭 먼저 여쭤봅니다'] },
+    { tag: '세팅 그 뒤', title: '피드백·AS', amount: '자유롭게', unit: '', items: ['쓰다가 막히면 언제든 편하게 질문', '잘 돌아가는지 함께 살펴보기', '혼자 두지 않고 끝까지 챙기기'] }
+  ],
+  priceNote: '방문 지역은 대전·세종입니다. AI 서비스 구독료는 본인 이름으로 직접 결제하시고, 계정 비밀번호는 당일 직접 입력하세요.',
+  patience: [
+    { title: '블로그는 하루아침에 자라지 않아요', desc: '오늘 한 편을 쌓으면 한 달 뒤엔 서른 편이 되고, 한 편이 블로그와 스레드로 퍼지며 조금씩 넓어집니다. 조급해하지 않고 한 달을 기다려 주실수록 결과가 달라져요.' },
+    { title: '써 두신 이야기가 있으면 더 빨라요', desc: '그동안 모아 둔 글, 강의 자료, 일하며 쌓인 이야기가 있다면 그것부터 콘텐츠로 꺼냅니다. 없어도 괜찮아요. 오늘부터 함께 쌓으면 됩니다.' },
+    { title: '한 문장만 생각해 와 주세요', desc: '"이게 어떻게 되면 좋겠다." 그 한 문장이면 충분합니다. 고민을 많이 해 보신 만큼 2시간이 더 알차게 쓰여요.' }
+  ],
+  quotes: [
+    { text: '3년 동안 묵혀 둔 이야기가 콘텐츠가 됐어요. 세팅하고 한 달이 채 안 돼, 블로그를 검색해 찾아온 호주에 계신 분이 처음으로 상담을 신청했어요.', who: '코칭센터 대표 코치님', note: '블로그 대문·자동화 세팅' },
+    { text: '궁금한 걸 너무 쉽게 잘 받아 주시고, 편하게 물어볼 수 있게 해 주세요. 그게 제일 큰 장점이에요.', who: '코칭센터 대표 코치님', note: '세팅 뒤 통화에서' },
+    { text: '세팅도 좋았지만, 끝나고도 계속 챙겨 주시는 게 가장 좋아요.', who: '세팅 받은 분들이 가장 많이 하신 말', note: '이후 팔로우업' }
+  ],
+  faq: [
+    { q: '컴퓨터가 많이 낯선데 괜찮을까요?', a: '괜찮아요. 저도 1단계부터 시작했고, 그 눈높이에서 하나씩 알려 드려요. 모르는 건 몇 번이고 다시 물어보셔도 됩니다.' },
+    { q: '2시간 안에 다 끝나나요?', a: '미리 대화하고 시안을 준비해 가기 때문에 기본 세팅은 2시간 안에 마칩니다. 더 배우고 싶은 게 있으면 시간당 10만 원으로 이어서 해요.' },
+    { q: '끝나고 모르는 게 생기면요?', a: '언제든 편하게 물어보세요. 세팅 뒤 피드백과 AS는 자유롭게 챙겨 드립니다. 한 번 세팅하고 끝나는 과외가 아니에요.' },
+    { q: '바로 효과가 나나요?', a: '글이 쌓이는 시간이 필요해요. 한 달쯤은 편한 마음으로 지켜봐 주세요. 써 두신 글이나 자료가 많을수록 더 빨리 자랍니다.' },
+    { q: '무엇을 준비하면 되나요?', a: '평소 쓰시는 노트북, 지금 쓰는 블로그 주소, 그리고 "이게 어떻게 되면 좋겠다"는 한 문장이면 됩니다.' }
   ],
   writing: [
     { media: '퍼블리', date: '2026-11-09', title: '채팅창 말고 폴더에 맡기세요: 비개발자의 클로드 코드 기획안 작성법', note: '유료 구독 아티클 · 2026-11 대기업 C사 사내 교육(LMS) 콘텐츠로 선정', url: 'https://publy.co/content/8211' },
@@ -360,6 +469,17 @@ $('heroTitle').textContent = DATA.hero.title;
 $('heroLead').textContent = DATA.hero.lead;
 $('ctaPrimary').textContent = DATA.hero.cta.label; $('ctaPrimary').href = DATA.hero.cta.url;
 $('facts').innerHTML = DATA.facts.map(f => `<div class="box"><span class="t-title3 c-strong">${esc(f.value)}</span><span class="t-label1 c-3">${esc(f.label)}</span></div>`).join('');
+
+
+$('worryList').innerHTML = DATA.worries.map((w,i) => `<div class="box worry"><span class="dot">${i+1}</span><span class="t-body1r c-strong">${esc(w)}</span></div>`).join('');
+$('worryAnswer').textContent = DATA.worryAnswer;
+$('stepList').innerHTML = DATA.steps.map((s,i) => `<div class="box step${s.after ? ' after' : ''}"><span class="num">${i+1}</span><div class="t-headline1 c-strong">${esc(s.title)}</div><div class="t-body2r c-2">${esc(s.desc)}</div></div>`).join('');
+$('priceList').innerHTML = DATA.prices.map(p => `<div class="box price${p.main ? ' main' : ''}"><div class="badges"><span class="badge badge-s ${p.main ? 'badge-brand' : 'badge-neutral'}">${esc(p.tag)}</span></div><div class="t-headline1 c-2">${esc(p.title)}</div><div class="amount">${esc(p.amount)}${p.unit ? '<small>'+esc(p.unit)+'</small>' : ''}</div><ul>${p.items.map(x => '<li>'+esc(x)+'</li>').join('')}</ul></div>`).join('');
+$('priceNote').textContent = DATA.priceNote;
+$('patienceList').innerHTML = DATA.patience.map(p => `<div class="box"><div class="t-headline1 c-strong" style="margin-bottom:8px">${esc(p.title)}</div><div class="t-body2r c-2">${esc(p.desc)}</div></div>`).join('');
+$('quoteList').innerHTML = DATA.quotes.map(q => `<div class="box quote"><blockquote>${esc(q.text)}</blockquote><div><div class="t-label1 w-b c-strong">${esc(q.who)}</div><div class="t-caption1 c-3">${esc(q.note)}</div></div></div>`).join('');
+$('faqList').innerHTML = DATA.faq.map((f,i) => `<details${i===0 ? ' open' : ''}><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('');
+$('ctaBottom').textContent = DATA.hero.cta.label; $('ctaBottom').href = DATA.hero.cta.url;
 
 $('writingList').innerHTML = vis(DATA.writing).map(w => box(w.url,
   `<div class="badges"><span class="badge badge-s badge-brand">${esc(w.media)}</span><span class="badge badge-s badge-outlined">${esc(w.date)}</span></div>
