@@ -245,6 +245,13 @@ body{word-break:keep-all;overflow-wrap:anywhere}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:st}
 .step{display:flex;flex-direction:column;gap:8px}
 .step .num{width:36px;height:36px;border-radius:50%;background:var(--brand);color:var(--color-background-body);display:flex;align-items:center;justify-content:center;font-weight:700}
+.step-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.step-tag{font-size:13px;line-height:18px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--color-accent-muted);color:var(--fg-strong);white-space:nowrap}
+.map-start{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.start-pill{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px;background:var(--brand);color:var(--color-background-body)}
+.start-pill::after{content:"→"}
+.map-more{margin-top:12px}
+.map-more a{font-weight:700;text-decoration:underline}
 .step.after{box-shadow:inset 0 0 0 2px #4FB393,0 8px 24px -12px rgba(46,38,32,.18)!important}
 .prices{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:12px}
 .price{display:flex;flex-direction:column;gap:10px}
@@ -308,8 +315,10 @@ body{word-break:keep-all;overflow-wrap:anywhere}
   </div></section>
 
   <section id="how"><div class="container">
-    <div class="shead shead-l"><h2>AI 과외는 이렇게 흘러가요</h2><p class="t-body1 c-2">상담 선생님과 이야기하듯, 먼저 듣고 천천히 함께 갑니다.</p></div>
+    <div class="shead shead-l"><h2>따라만 오세요, AI 과외 지도</h2><p class="t-body1 c-2">여기서 시작해 1번부터 차례로. 상담 선생님과 이야기하듯, 먼저 듣고 천천히 함께 갑니다.</p></div>
+    <div class="map-start"><span class="start-pill">여기서 시작</span><span class="t-label1 c-3">문의는 카톡이나 상담 폼으로 편하게</span></div>
     <div class="steps" id="stepList"></div>
+    <p class="t-label1 c-3 map-more"><a href="#price">요금 자세히 보기</a> · 상담 폼과 카톡 안내도 같은 요금이에요.</p>
   </div></section>
 
   <section id="promise"><div class="container">
@@ -432,10 +441,10 @@ const DATA = {
   ],
   worryAnswer: '괜찮아요. 저도 코딩을 모르는 1단계에서 시작했습니다. 그래서 한 번에 열 단계를 쏟아 내지 않고, 지금 계신 자리에서 한 걸음씩 같이 갑니다. 숨 차지 않게, 내 속도로요.',
   steps: [
-    { title: '먼저 편하게 이야기 나눠요', desc: '지금 무엇이 가장 고민인지, 어떻게 되면 좋겠는지 대화로 먼저 듣습니다. 써 두신 글이나 블로그가 있으면 함께 받아 둡니다.' },
-    { title: '시안을 먼저 보내 드려요', desc: '들은 이야기로 블로그 대문과 방향을 미리 만들어 보내 드리고, 마음에 드시는지 확인한 뒤에 만납니다.' },
-    { title: '세팅 당일, 2시간 과외', desc: '옆에 앉아 같은 화면을 보며 함께 세팅합니다. 모르는 건 그 자리에서 몇 번이고 다시 물어보셔도 돼요.' },
-    { title: '그다음부터가 진짜예요', desc: '세팅이 끝나도 혼자 두지 않습니다. 쓰다가 막히거나 궁금한 게 생기면 언제든 물어보세요. 피드백과 AS를 자유롭게, 꼼꼼히 챙겨 드립니다.', after: true }
+    { tag: '문의는 무료', title: '먼저 편하게 이야기 나눠요', desc: '지금 무엇이 가장 고민인지, 어떻게 되면 좋겠는지 대화로 먼저 듣습니다. 써 두신 글이나 블로그가 있으면 함께 받아 둡니다.' },
+    { tag: '과외비에 포함', title: '시안을 먼저 보내 드려요', desc: '들은 이야기로 블로그 대문과 방향을 미리 만들어 보내 드리고, 마음에 드시는지 확인한 뒤에 만납니다.' },
+    { tag: '2시간 30만 원', title: '세팅 당일, 2시간 과외', desc: '옆에 앉아 같은 화면을 보며 함께 세팅합니다. 모르는 건 그 자리에서 몇 번이고 다시 물어보셔도 돼요.' },
+    { tag: '추가 비용 없음', title: '그다음부터가 진짜예요', desc: '세팅이 끝나도 혼자 두지 않습니다. 쓰다가 막히거나 궁금한 게 생기면 언제든 물어보세요. 피드백과 AS를 자유롭게, 꼼꼼히 챙겨 드립니다.', after: true }
   ],
   promises: [
     { title: '물고기 대신, 잡는 법을 알려 드려요', desc: '대신 해 드리고 끝내지 않습니다. 과외가 끝나면 사장님이 직접 AI에게 말로 시키고 고칠 수 있도록, 손에 익을 때까지 같이 합니다.' },
@@ -533,7 +542,7 @@ $('facts').innerHTML = DATA.facts.map(f => `<div class="box"><span class="t-titl
 
 $('worryList').innerHTML = DATA.worries.map((w,i) => `<div class="box worry"><span class="dot">${i+1}</span><span class="t-body1r c-strong">${esc(w)}</span></div>`).join('');
 $('worryAnswer').textContent = DATA.worryAnswer;
-$('stepList').innerHTML = DATA.steps.map((s,i) => `<div class="box step${s.after ? ' after' : ''}"><span class="num">${i+1}</span><div class="t-headline1 c-strong">${esc(s.title)}</div><div class="t-body2r c-2">${esc(s.desc)}</div></div>`).join('');
+$('stepList').innerHTML = DATA.steps.map((s,i) => `<div class="box step${s.after ? ' after' : ''}"><div class="step-top"><span class="num">${i+1}</span>${s.tag ? `<span class="step-tag">${esc(s.tag)}</span>` : ''}</div><div class="t-headline1 c-strong">${esc(s.title)}</div><div class="t-body2r c-2">${esc(s.desc)}</div></div>`).join('');
 $('promiseList').innerHTML = DATA.promises.map(p => `<div class="box"><div class="t-headline1 c-strong" style="margin-bottom:8px">${esc(p.title)}</div><div class="t-body2r c-2">${esc(p.desc)}</div></div>`).join('');
 const cardHtml = p => `<div class="box"><div class="t-headline1 c-strong" style="margin-bottom:8px">${esc(p.title)}</div><div class="t-body2r c-2">${esc(p.desc)}</div></div>`;
 $('lectureList').innerHTML = DATA.lectures.map(cardHtml).join('');
