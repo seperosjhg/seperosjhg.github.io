@@ -259,7 +259,7 @@ svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z
   <div class="hud">
     <div>
       <h1>조차장 성장 스킬트리</h1>
-      <div class="sub">2026년 4월 클로드 코드 첫 실행부터 지금까지, 밖으로 보인 활동과 성과 · 마지막 업데이트 <span id="updated">2026-12-06</span></div>
+      <div class="sub">2026년 4월 클로드 코드 첫 실행부터 지금까지, 밖으로 보인 활동과 성과 · 마지막 업데이트 <span id="updated">2026-12-22</span></div>
     </div>
     <div class="stats" id="stats"></div>
   </div>
@@ -337,7 +337,7 @@ const B = [
    {t:'리틀리 사례 갤러리 공개', d:'11/5'},
    {t:'이름 확정: 알아서홍보 (by 조차장)', d:'11/14', m:'아내가 지어 준 이름'},
    {t:'네이버 엑스퍼트 승인', d:'11/24', m:'1:1 상담 30분 상품'},
-   {t:'세팅·시연 사례 8곳', d:'11/28', m:'간호학원 · 상담 · 코칭 · 매장 등 (대전 · 세종)'},
+   {t:'세팅·시연 사례 9곳', d:'12/21', m:'간호학원 · 상담 · 코칭 · 매장 등 (대전 · 세종)'},
    {t:'온라인 문의로 첫 계약', d:'지금은 소개로만', lock:1}
  ]},
  {id:'money', pos:7, c:'var(--c-money)', ic:'₩', name:'수익화·출판', line:'유료 글 · 전자책 · 아마존 KDP', nodes:[
@@ -385,7 +385,7 @@ document.getElementById('xpbar').style.width=Math.round(done/total*100)+'%';
 document.getElementById('xpt').textContent='업적 '+done+' / '+total+' 달성 · 다음 퀘스트 '+(total-done)+'개';
 const sum=CH.reduce((a,c)=>a+c.v,0);
 document.getElementById('stats').innerHTML=[
- ['Lv.9','4월부터 9개월째'],[done+'개','달성한 업적'],[sum.toLocaleString(),'채널 합계 (겹침 포함)'],['8곳','세팅·시연 사례'],['5개','글 쓰는 매체']
+ ['Lv.9','4월부터 9개월째'],[done+'개','달성한 업적'],[sum.toLocaleString(),'채널 합계 (겹침 포함)'],['9곳','세팅·시연 사례'],['5개','글 쓰는 매체']
 ].map(s=>'<div class="stat"><b>'+s[0]+'</b><span>'+s[1]+'</span></div>').join('');
 const max=Math.max(...CH.map(c=>c.v));
 document.getElementById('bars').innerHTML=CH.map(c=>'<div class="bar"><div>'+c.k+'</div><div class="tr"><i style="width:'+Math.max(2,c.v/max*100)+'%;background:'+c.c+'"></i></div><div class="v">'+c.v.toLocaleString()+'</div><div class="f">'+c.d+' 기준'+(c.f?' · '+c.f:'')+'</div></div>').join('');
