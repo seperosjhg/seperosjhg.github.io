@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2시간 AI 과외 미리 맛보기 · 알아서홍보 by 조차장</title>
+<meta name="description" content="AI 과외에서 무엇을 하는지 직접 한 조각 해 보는 맛보기예요. 네 칸만 채우면 AI에게 건넬 말이 만들어지고, 2시간 순서와 끝나고 손에 남는 것을 한눈에 볼 수 있어요.">
+<link rel="canonical" href="https://seperosjhg.github.io/taste/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="알아서홍보">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="2시간 AI 과외, 화면으로 미리 맛보기 · 알아서홍보">
+<meta property="og:image" content="https://seperosjhg.github.io/taste/cover.jpg">
+<meta property="og:description" content="네 칸만 채워 보세요. 과외에서 하는 일 한 조각을 지금 직접 해 볼 수 있어요.">
+<meta property="og:url" content="https://seperosjhg.github.io/taste/">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1EKR5MZLEY"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1EKR5MZLEY');</script>
+<style>
+/* 알아서홍보 홈페이지와 같은 종이 느낌(아이보리·네이비·민트). 글자와 간격은 몽타주 규칙. */
+:root{
+  --bg:#F7F2E8;--card:#FFFDF8;--muted:#EFE7D8;--fg:#2E2620;--fg2:#5F5349;--fg3:#75685C;--line:#E8DECD;
+  --sk:#E6DCCB;--primary:#2C3A5A;--on-primary:#FFFFFF;--mint:#4FB393;--mintbg:#DDEFE7;--mintfg:#256B57;
+  --shadow:0 1px 0 rgba(46,38,32,.04),0 8px 24px -16px rgba(46,38,32,.22);
+  --r-s:12px;--r-m:18px;--r-l:24px;
+}
+html[data-theme="dark"]{
+  --bg:#1B1815;--card:#26221D;--muted:#302A24;--fg:#F3ECE0;--fg2:#C7BBAC;--fg3:#A99D8E;--line:#3B352E;
+  --sk:#5A5148;--primary:#F2D277;--on-primary:#1B1815;--mint:#5CC3A1;--mintbg:#1F3A32;--mintfg:#9BE3C9;
+  --shadow:0 1px 0 rgba(0,0,0,.2),0 8px 24px -16px rgba(0,0,0,.6);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Pretendard",-apple-system,"Malgun Gothic",sans-serif;font-size:16px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 72px}
+a{color:var(--mintfg)}
+h1,h2,h3,p{margin:0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--fg2)}
+.top a{text-decoration:none;color:var(--fg2);display:inline-flex;align-items:center;min-height:40px;padding:4px 8px 4px 0}
+.tbtn{min-height:36px;padding:6px 14px;border-radius:999px;border:0;background:transparent;box-shadow:inset 0 0 0 1.5px var(--line);color:var(--fg2);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.badge{display:inline-block;background:var(--mintbg);color:var(--mintfg);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:700}
+.hero{padding:28px 0 8px}
+.hero h1{font-size:34px;line-height:1.3;letter-spacing:-.025em;margin:16px 0 12px}
+.lead{color:var(--fg2);font-size:17px;line-height:1.7}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--primary);color:var(--on-primary)}
+.btn.o{background:transparent;color:var(--primary);box-shadow:inset 0 0 0 1.5px var(--primary)}
+.btn.s{min-height:42px;padding:8px 16px;font-size:14px}
+section{margin-top:56px;scroll-margin-top:16px}
+.eyebrow{color:var(--mintfg);font-weight:700;font-size:14px;letter-spacing:.01em}
+h2{font-size:26px;line-height:1.35;letter-spacing:-.02em;margin:6px 0 10px}
+.sub{color:var(--fg2);margin-bottom:20px}
+.card{background:var(--card);border-radius:var(--r-m);padding:20px;box-shadow:var(--shadow)}
+.jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.jump a{font-size:14px;font-weight:600;text-decoration:none;color:var(--fg2);background:var(--muted);border-radius:999px;padding:8px 14px}
+
+/* 예시 그림: 몇 마디 → 블로그 글 */
+.mock{margin-top:28px;padding:0;overflow:hidden}
+.mock-bar{display:flex;align-items:center;gap:6px;padding:12px 16px;background:var(--muted);font-size:13px;color:var(--fg2);font-weight:600}
+.mock-bar i{width:9px;height:9px;border-radius:50%;background:var(--line);display:block}
+.mock-bar span{margin-left:8px}
+.mock-body{display:grid;grid-template-columns:1fr 1.2fr;gap:16px;padding:18px}
+.mock-col .cap{font-size:13px;color:var(--fg3);font-weight:600;margin-bottom:8px}
+.bubble{display:inline-block;background:var(--mintbg);color:var(--mintfg);font-weight:700;border-radius:16px 16px 16px 4px;padding:10px 14px;font-size:15px}
+.bubble b{display:inline-block;white-space:nowrap;font-weight:700;animation:type 10s steps(15,end) infinite}
+.sk{display:block;border-radius:6px;background:var(--sk);transform-origin:left center;animation:show 10s ease infinite backwards}
+.sk.t{height:16px;width:70%;background:var(--fg3);opacity:.9;animation-delay:2.6s}
+.sk.i{height:64px;margin-top:10px;background:var(--mintbg);animation-delay:3.1s}
+.sk.l{height:9px;margin-top:9px}
+.sk.l1{animation-delay:3.6s}.sk.l2{width:92%;animation-delay:4s}.sk.l3{width:96%;animation-delay:4.4s}.sk.l4{width:60%;animation-delay:4.8s}
+@keyframes type{0%{clip-path:inset(0 100% 0 0)}20%,92%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}
+@keyframes show{0%{opacity:0;transform:scaleX(.15)}5%{opacity:1;transform:scaleX(1)}88%{opacity:1;transform:scaleX(1)}95%,100%{opacity:0;transform:scaleX(1)}}
+.mock-quote{border-top:1px solid var(--line);padding:16px 18px}
+.mock-quote q{quotes:none;display:block;font-size:18px;line-height:1.55;font-weight:700;letter-spacing:-.01em}
+.mock-quote small{display:block;color:var(--fg3);font-size:13px;margin-top:4px}
+.mock-note{padding:0 18px 14px;font-size:13px;color:var(--fg3)}
+@media (prefers-reduced-motion:reduce){.bubble b,.sk{animation:none}}
+
+/* 받는 것 / 배우는 것 */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vs .card{padding:18px 16px}
+.vs .card.on{box-shadow:inset 0 0 0 2px var(--mint),var(--shadow)}
+.ico{width:40px;height:40px;color:var(--fg3)}
+.on .ico,.kit .ico{color:var(--mintfg)}
+.ico svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.vs h3{font-size:18px;line-height:1.4;margin:10px 0 8px}
+.vs ul{margin:0;padding-left:18px;color:var(--fg2);font-size:15px}
+.vs li{margin-bottom:6px}
+.vs .left{margin-top:12px;font-size:14px;color:var(--fg)}
+.vs .left b{display:block;color:var(--fg3);font-size:12px;font-weight:700;margin-bottom:2px}
+.say{margin-top:14px;background:var(--mintbg);border-radius:var(--r-m);padding:16px 18px;color:var(--fg)}
+.say b{color:var(--mintfg)}
+
+/* 맛보기 */
+.try label{display:block;font-weight:700;font-size:15px;margin:16px 0 6px}
+.try label:first-of-type{margin-top:0}
+.try label span{color:var(--mintfg);margin-right:6px}
+.try input[type=text]{width:100%;min-height:50px;border-radius:var(--r-s);border:1.5px solid var(--line);background:var(--bg);color:var(--fg);font:inherit;font-size:16px;padding:10px 14px}
+.try input[type=text]:focus{outline:0;border-color:var(--mint);box-shadow:0 0 0 3px var(--mintbg)}
+.try input::placeholder{color:var(--fg3)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:42px;padding:8px 14px;border-radius:999px;border:0;background:var(--muted);color:var(--fg2);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--mint);color:#10241D}
+.out-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:22px 0 8px}
+.out-h b{font-size:15px}
+.out{background:var(--bg);border:1.5px dashed var(--mint);border-radius:var(--r-s);padding:16px;font-size:15px;line-height:1.75;white-space:pre-wrap}
+.out mark{background:var(--mintbg);color:var(--mintfg);font-weight:700;border-radius:4px;padding:1px 4px}
+.out .ph{color:var(--fg3)}
+.hint{font-size:13px;color:var(--fg3);margin-top:10px}
+.toast{min-height:22px;font-size:14px;font-weight:700;color:var(--mintfg);margin-top:10px}
+.after{margin-top:16px}
+.after h3{font-size:18px;margin-bottom:8px}
+.after ol{margin:10px 0 0;padding-left:20px;color:var(--fg2)}
+.after li{margin-bottom:6px}
+
+/* 2시간 순서 */
+.flow{list-style:none;margin:0;padding:0;position:relative}
+.flow::before{content:"";position:absolute;left:17px;top:18px;bottom:18px;width:2px;background:var(--line)}
+.flow li{position:relative;padding:0 0 18px 52px}
+.flow li:last-child{padding-bottom:0}
+.flow .n{position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--primary);color:var(--on-primary);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.flow .n.soft{background:var(--muted);color:var(--fg2);font-size:12px}
+.flow h3{font-size:17px;line-height:1.5;padding-top:4px}
+.flow h3 em{font-style:normal;font-size:12px;font-weight:700;background:var(--mintbg);color:var(--mintfg);border-radius:999px;padding:3px 9px;margin-left:6px;white-space:nowrap}
+.flow p{color:var(--fg2);font-size:15px;margin-top:2px}
+.keep{display:inline-block;margin-top:8px;font-size:14px;font-weight:600;color:var(--mintfg);background:var(--mintbg);border-radius:10px;padding:5px 10px}
+.keep b{font-weight:700;margin-right:6px;opacity:.85}
+
+/* 낚시 도구 다섯 가지 */
+.kit{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kit .card{display:flex;gap:14px;align-items:flex-start}
+.kit .card:last-child{grid-column:1 / -1}
+.kit .ico{flex:0 0 40px}
+.kit h3{font-size:16px;line-height:1.45}
+.kit h3 small{display:block;color:var(--mintfg);font-size:13px;font-weight:700}
+.kit p{color:var(--fg2);font-size:14px;margin-top:2px}
+
+/* 들은 말 */
+.quotes{display:grid;gap:12px}
+.quote q{quotes:none;display:block;font-size:18px;line-height:1.55;font-weight:700;letter-spacing:-.01em}
+.quote small{display:block;color:var(--fg3);font-size:13px;margin-top:6px}
+.story{margin-top:12px;background:var(--mintbg);border-radius:var(--r-m);padding:18px 20px}
+.story p + p{margin-top:8px}
+.note{font-size:13px;color:var(--fg3);margin-top:10px}
+
+/* 맞는 분 */
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fit h3{font-size:16px;margin-bottom:8px}
+.fit ul{margin:0;padding-left:18px;color:var(--fg2);font-size:15px}
+.fit li{margin-bottom:6px}
+.prep{margin-top:12px;font-size:15px;color:var(--fg2)}
+.prep b{color:var(--fg)}
+
+/* 마무리 */
+.closing{text-align:center;padding:28px 20px}
+.closing img{width:112px;height:112px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 5px var(--card),0 0 0 7px var(--mint)}
+.closing h2{margin-top:18px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:16px 0 4px}
+.facts span{font-size:14px;font-weight:600;background:var(--muted);color:var(--fg);border-radius:999px;padding:7px 13px}
+.closing .btns{justify-content:center}
+.foot{margin-top:28px;font-size:13px;color:var(--fg3);text-align:center}
+
+@media (max-width:600px){
+  .hero h1{font-size:28px}
+  h2{font-size:23px}
+  .mock-body{grid-template-columns:1fr}
+  .kit,.fit{grid-template-columns:1fr}
+  .vs{gap:8px}
+  .vs .card{padding:14px 12px}
+  .vs h3{font-size:16px}
+  .vs ul{font-size:14px;padding-left:16px}
+  .btn{flex:1 1 100%}
+  .btn.s{flex:0 0 auto}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="https://seperosjhg.github.io/">← 알아서홍보 홈으로</a>
+    <button class="tbtn" id="themeBtn" type="button">어둡게</button>
+  </div>
+
+  <header class="hero">
+    <span class="badge">2시간 AI 과외 · 화면으로 미리 맛보기</span>
+    <h1>물고기 말고,<br>잡는 법을 가져가세요</h1>
+    <p class="lead">AI 과외가 좋다는데, 가서 뭘 하는지는 말로 들어도 잘 안 와닿죠. 그래서 과외에서 하는 일 한 조각을 여기서 직접 해 보실 수 있게 했어요. 네 칸만 채우면 됩니다.</p>
+    <div class="btns">
+      <a class="btn p" href="#try">네 칸 채워 보기</a>
+      <a class="btn o" href="#flow">2시간 순서 먼저 보기</a>
+    </div>
+
+    <div class="card mock" aria-label="과외 날 보게 되는 장면을 그린 예시 그림">
+      <div class="mock-bar"><i></i><i></i><i></i><span>과외 날 보게 되는 장면 · 예시 그림</span></div>
+      <div class="mock-body">
+        <div class="mock-col">
+          <div class="cap">사장님이 건넨 몇 마디</div>
+          <div class="bubble"><b>이번 주 새 소식 글 써 줘</b></div>
+        </div>
+        <div class="mock-col">
+          <div class="cap">빈 블로그에 생기는 글</div>
+          <span class="sk t"></span><span class="sk i"></span>
+          <span class="sk l l1"></span><span class="sk l l2"></span><span class="sk l l3"></span><span class="sk l l4"></span>
+        </div>
+      </div>
+      <p class="mock-note">이해를 돕는 그림이에요. 실제 화면은 이와 다르고, 글이 나오기까지 시간이 조금 걸려요.</p>
+      <div class="mock-quote">
+        <q>우와, 진짜 몇 마디 안 했는데 기가 막히게 만들어 주네요.</q>
+        <small>처음 과외 날, 블로그 글이 만들어지는 걸 보신 분들이 자주 하시는 말. 가까운 분들께 무료로 해 드리던 때와 유료로 막 시작한 때에 들은 말이에요.</small>
+      </div>
+    </div>
+
+    <nav class="jump" aria-label="이 화면에서 바로 가기">
+      <a href="#vs">받기와 배우기</a>
+      <a href="#try">맛보기</a>
+      <a href="#flow">2시간 순서</a>
+      <a href="#kit">손에 남는 것</a>
+      <a href="#ask">물어보기</a>
+    </nav>
+  </header>
+
+  <section id="vs">
+    <div class="eyebrow">먼저, 무엇이 다른가요</div>
+    <h2>받는 것과 배우는 것</h2>
+    <p class="sub">몇 마디로 글이 나오는 건 구경하고 끝나는 일이 아니에요. 과외 날 사장님이 직접 해 보시는 일이에요.</p>
+    <div class="vs">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 24c6-9 15-12 24-8 4 1.7 7 4.5 9 8-2 3.5-5 6.3-9 8-9 4-18 1-24-8z"/><path d="M10 24l-6-7v14z"/><circle cx="35" cy="22" r="1.4"/><path d="M23 18c3 3.5 3 8.5 0 12"/></svg></div>
+        <h3>물고기를 받으면</h3>
+        <ul>
+          <li>글 몇 편, 화면 한 장이 생겨요</li>
+          <li>다음 글이 필요하면 보통 다시 부탁하게 돼요</li>
+        </ul>
+        <p class="left"><b>손에 남는 것</b>결과물</p>
+      </div>
+      <div class="card on">
+        <div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 42L33 7"/><path d="M33 7v19"/><path d="M33 26a4.5 4.5 0 1 1-4.5 4.5"/><circle cx="14" cy="32.5" r="3.2"/></svg></div>
+        <h3>잡는 법을 배우면</h3>
+        <ul>
+          <li>내 노트북에서 내 손으로 만들어요</li>
+          <li>다음 글도 혼자 이어 갈 수 있게 익혀요</li>
+        </ul>
+        <p class="left"><b>손에 남는 것</b>도구, 시키는 법, 물어볼 선생님</p>
+      </div>
+    </div>
+    <p class="say">맡기는 쪽이 잘 맞는 분도 계세요. 직접 해 보고 싶은 분께는 과외가 맞습니다. 과외가 끝날 때 제가 세어 보는 건 <b>깔아 드린 도구의 수가 아니라, 혼자 하실 수 있게 된 일</b>이에요.</p>
+  </section>
+
+  <section id="try">
+    <div class="eyebrow">지금 해 보는 맛보기</div>
+    <h2>과외 둘째 순서를 미리 해 보세요</h2>
+    <p class="sub">위 그림처럼 몇 마디로 글이 나오려면, AI가 먼저 사장님 일을 알고 있어야 해요. 사장님만 아는 이야기는 AI가 알 수 없으니까요. 그래서 과외에서는 글을 시키기 전에 AI에게 내 일부터 알려 줍니다. 아래 네 칸이 그 맛보기예요.</p>
+    <div class="card try">
+      <label for="f1"><span>1</span>어떤 일을 하세요?</label>
+      <input type="text" id="f1" placeholder="예: 동네 빵집, 심리 상담, 피아노 학원" autocomplete="off">
+      <label for="f2"><span>2</span>주로 어떤 손님이 오세요?</label>
+      <input type="text" id="f2" placeholder="예: 아이 키우는 30~40대 엄마" autocomplete="off">
+      <label for="f3"><span>3</span>손님이 좋아해 주는 한 가지는요?</label>
+      <input type="text" id="f3" placeholder="예: 그날 구운 빵만 팔아요" autocomplete="off">
+      <label id="toneLabel"><span>4</span>평소 내 말투는요?</label>
+      <div class="chips" id="tones" role="group" aria-labelledby="toneLabel"></div>
+      <label id="askLabel" style="margin-top:22px">무엇을 시켜 볼까요?</label>
+      <div class="chips" id="asks" role="group" aria-labelledby="askLabel"></div>
+
+      <div class="out-h"><b>AI에게 건넬 말</b><button class="btn o s" id="fillBtn" type="button">빈칸 예시로 채우기</button></div>
+      <div class="out" id="out"></div>
+      <div class="btns" style="margin-top:14px"><button class="btn p" id="copyBtn" type="button">이 말 복사하기</button></div>
+      <div class="toast" id="toast" role="status"></div>
+      <p class="hint">이 화면은 "AI에게 건넬 말"까지만 만들어요. 챗GPT, 클로드, 제미나이처럼 쓰시는 AI 대화창에 붙여 넣으면 결과가 나옵니다. 그냥 "글 써 줘"라고 했을 때와 무엇이 다른지 보세요.</p>
+      <p class="hint">적으신 내용은 이 화면 안에서만 쓰이고, 어디로도 보내거나 저장하지 않아요. 손님 이름이나 전화번호 같은 개인정보는 적지 마세요. 이 화면에 몇 분이 다녀가셨는지 세는 도구(구글 애널리틱스, 쿠키 사용)는 쓰고 있지만, 적으신 글자는 거기로 가지 않습니다.</p>
+    </div>
+    <div class="card after">
+      <h3>방금 하신 게 과외의 한 조각이에요</h3>
+      <p>과외 둘째 순서 "내 일에 맞게 맞추기"의 맛보기였어요. 과외 날에는 여기서 세 가지를 더 합니다.</p>
+      <ol>
+        <li>붙여 넣을 때마다 다시 알려 주지 않아도 되게, 도구가 내 일을 늘 기억하도록 넣어 둬요.</li>
+        <li>써 두신 글과 자료를 함께 넣어서, 글이 내 말투를 닮게 해요.</li>
+        <li>나온 글을 고치는 법, 다시 시키는 법을 옆에서 같이 해 봐요.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="eyebrow">과외 날</div>
+    <h2>2시간, 이렇게 흘러가요</h2>
+    <p class="sub">가장 최근 과외에서 실제로 한 순서예요. 하시는 일에 따라 달라집니다. 미리 이야기 나누고 시안을 준비해 가기 때문에 기본 세팅은 2시간 안에 마쳐요. 순서마다 사장님 손에 남는 것을 같이 적었어요.</p>
+    <ol class="flow">
+      <li><span class="n soft">미리</span><h3>편하게 이야기 나누기</h3><p>어떻게 되면 좋을지 먼저 들어요. 듣고 나서 "이렇게 바꾸면 어떨까요" 하는 시안(미리 보는 그림)을 만들어 보내 드립니다.</p><span class="keep"><b>남는 것</b>내 일에 맞춘 시안</span></li>
+      <li><span class="n">1</span><h3>AI 도구 깔기</h3><p>쓰시는 노트북에 AI 도구(글을 써 주고 일을 거들어 주는 프로그램)를 깔고, 내 계정으로 직접 로그인해요.</p><span class="keep"><b>남는 것</b>내 노트북에서 돌아가는 AI 도구</span></li>
+      <li><span class="n">2</span><h3>내 일에 맞게 맞추기<em>방금 맛본 곳</em></h3><p>AI가 내 가게와 내 말투를 알도록 처음 설정을 같이 잡아요.</p><span class="keep"><b>남는 것</b>내 일을 아는 AI</span></li>
+      <li><span class="n">3</span><h3>블로그 고치기</h3><p>대문(블로그 맨 위 그림)과 소개를 고치고, 글이 올라가는 흐름을 만들어요.</p><span class="keep"><b>남는 것</b>글이 예약으로 나가는 블로그</span></li>
+      <li><span class="n">4</span><h3>SNS 고치기</h3><p>소개 글과 링크를 한눈에 알아보게 정리해요.</p><span class="keep"><b>남는 것</b>처음 본 사람도 알아보는 소개</span></li>
+      <li><span class="n">5</span><h3>홈페이지 열고, 묻고 답하기</h3><p>한 장짜리 홈페이지를 열고, 남은 시간은 궁금한 것을 마음껏 물어봐요. 가장 오래 걸리는 것도, 가장 많이 남는 것도 이 시간이에요.</p><span class="keep"><b>남는 것</b>한 장짜리 내 홈페이지, 혼자 시켜 본 경험</span></li>
+      <li><span class="n soft">그 뒤</span><h3>막히면 언제든 물어보기</h3><p>한 번 세팅하고 끝나는 과외가 아니에요. 쓰다가 막히면 편하게 물어보세요.</p><span class="keep"><b>남는 것</b>물어볼 선생님</span></li>
+    </ol>
+  </section>
+
+  <section id="kit">
+    <div class="eyebrow">2시간 뒤</div>
+    <h2>가져가시는 낚시 도구 다섯 가지</h2>
+    <p class="sub">글 몇 편이 아니라, 글을 계속 만들 수 있는 도구 한 벌을 가져가세요.</p>
+    <div class="kit">
+      <div class="card"><div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 42L33 7"/><path d="M33 7v19"/><path d="M33 26a4.5 4.5 0 1 1-4.5 4.5"/><circle cx="14" cy="32.5" r="3.2"/></svg></div><div><h3><small>낚싯대</small>내 노트북의 AI 도구</h3><p>내 계정으로 깔려 있어서 집에서도 그대로 써요.</p></div></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="6" width="28" height="36" rx="4"/><path d="M17 16h14M17 24h14M17 32h8"/></svg></div><div><h3><small>미끼</small>나만 아는 이야기</h3><p>사장님만 아는 이야기와 써 둔 자료가 글감이 돼요.</p></div></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 18c4-4 8-4 12 0s8 4 12 0 8-4 14 0"/><path d="M5 28c4-4 8-4 12 0s8 4 12 0 8-4 14 0"/><path d="M5 38c4-4 8-4 12 0s8 4 12 0 8-4 14 0"/></svg></div><div><h3><small>낚시터</small>블로그, SNS, 홈페이지</h3><p>글이 올라갈 자리를 그날 같이 고쳐 둬요.</p></div></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 10h32a3 3 0 0 1 3 3v18a3 3 0 0 1-3 3H22l-9 8v-8H8a3 3 0 0 1-3-3V13a3 3 0 0 1 3-3z"/><path d="M15 22h.01M24 22h.01M33 22h.01"/></svg></div><div><h3><small>잡는 법</small>몇 마디로 시키고 고치는 법</h3><p>무엇을 알려 주고 어떻게 다시 시키는지 손에 익혀요.</p></div></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="16" r="6"/><path d="M5 40c0-7 5-12 12-12s12 5 12 12"/><circle cx="34" cy="19" r="4.5"/><path d="M33 30c6 0 10 4 10 10"/></svg></div><div><h3><small>낚시 친구</small>막히면 물어볼 선생님</h3><p>세팅 뒤 피드백과 AS(막힌 곳 봐 드리기)는 자유롭게 챙겨 드려요. 혼자 두지 않습니다.</p></div></div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="eyebrow">먼저 해 보신 분들</div>
+    <h2>옆에서 들은 말</h2>
+    <p class="sub">처음에는 가까운 분들께 무료로 해 드렸고, 그 뒤 유료 과외로 시작했어요. 아래는 무료로 해 드리던 때와 유료로 막 시작한 때에 들은 말을 누구인지 드러나지 않게 옮긴 거예요.</p>
+    <div class="quotes">
+      <div class="card quote"><q>이렇게 쉽게 될 수도 있는 거였어요?</q><small>빈 블로그가 채워지는 걸 보고 나서 하시는 말</small></div>
+      <div class="card quote"><q>이것도 돼요? 저것도 돼요?</q><small>쓰는 법을 알려 드리는 동안 가장 자주 받는 질문</small></div>
+      <div class="card quote"><q>세팅도 좋았지만, 끝나고도 계속 챙겨 주시는 게 가장 좋아요.</q><small>세팅 받은 분들이 가장 많이 하신 말</small></div>
+    </div>
+    <div class="story">
+      <p>누군가를 도와드리고, 그분이 신나게 새 길을 열어 하나씩 이루어 가는 모습을 볼 때 저는 제일 신납니다. 그래서 물고기를 건네기보다 잡는 법을 알려 드리고 싶어요.</p>
+      <p><b>조차장</b></p>
+    </div>
+    <p class="note">결과는 쌓인 글의 양과 꾸준함에 따라 사람마다 달라요.</p>
+  </section>
+
+  <section id="fit">
+    <div class="eyebrow">솔직하게</div>
+    <h2>이런 분께 잘 맞아요</h2>
+    <div class="fit">
+      <div class="card">
+        <h3>잘 맞아요</h3>
+        <ul>
+          <li>직접 해 보고 싶은 분</li>
+          <li>가게 이야기, 써 둔 글, 자료가 있는 분</li>
+          <li>한 달쯤 편한 마음으로 지켜볼 수 있는 분</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>덜 맞아요</h3>
+        <ul>
+          <li>전부 대신 해 주길 바라시는 분</li>
+          <li>다음 날 바로 손님이 늘길 기대하시는 분</li>
+        </ul>
+      </div>
+    </div>
+    <p class="prep">결과 숫자는 약속드리지 않아요. 글이 쌓이는 시간이 필요합니다. <b>준비물</b>은 평소 쓰시는 노트북, 지금 쓰는 블로그 주소, "이게 어떻게 되면 좋겠다"는 한 문장이에요.</p>
+  </section>
+
+  <section id="ask">
+    <div class="card closing">
+      <img src="https://seperosjhg.github.io/brand/jochajang-hello.jpg" alt="반갑게 인사하는 조차장 캐릭터" width="112" height="112" loading="lazy">
+      <h2>궁금한 게 하나라도 있으면,<br>그냥 물어보세요</h2>
+      <p class="sub" style="margin-bottom:0">위에서 만든 "AI에게 건넬 말"을 카톡에 붙여 주시면 이야기가 빨라져요.</p>
+      <div class="facts"><span>기본 과외 2시간 30만 원</span><span>더 원하실 때만 추가 1시간 10만 원</span><span>AI 구독료는 따로, 한 달 약 3만 원</span><span>대전·세종 방문</span><span>세팅 뒤 피드백·AS 자유롭게</span></div>
+      <p class="note" style="margin:6px 0 0">과외를 받으시려면 달마다 내는 AI 서비스 구독이 필요해요. 클로드 프로 기준으로 한 달 약 3만 원이고(환율과 결제하는 곳에 따라 조금 달라져요), 과외비와 따로 본인 이름으로 직접 결제하세요. 어떤 것을 쓸지는 과외 전에 같이 정해요.</p>
+      <div class="btns">
+        <a class="btn p" href="https://pf.kakao.com/_LFxaDX/chat" target="_blank" rel="noopener">카톡으로 물어보기</a>
+        <a class="btn o" href="https://seperosjhg.github.io/#price">요금과 사례 자세히 보기</a>
+        <a class="btn o" href="https://seperosjhg.github.io/checklist/">무료 홍보 점검표</a>
+      </div>
+    </div>
+    <p class="foot">알아서홍보 by 조차장 · 이 화면의 글과 그림은 AI와 함께 만들었어요.</p>
+  </section>
+</div>
+
+<script>
+(function(){
+  var TONES = [
+    ['다정하게','다정하고 따뜻하게'],
+    ['담백하게','담백하고 짧게'],
+    ['유쾌하게','유쾌하고 가볍게'],
+    ['차분하게','차분하고 믿음직하게']
+  ];
+  var ASKS = [
+    ['글감 5개','이번 주에 블로그에 올릴 글 주제 5개를 뽑아 줘. 주제마다 손님이 왜 궁금해할지 한 줄씩 붙여 줘.'],
+    ['SNS 소개 한 줄','인스타그램과 스레드 소개에 넣을 한 줄 소개를 3가지로 써 줘. 처음 본 사람이 무슨 일을 하는 곳인지 바로 알 수 있게.'],
+    ['단골 안내 글','단골 손님께 보낼 짧은 안내 글을 써 줘. 무엇을 알릴지는 나에게 먼저 물어봐 줘.'],
+    ['블로그 첫 글','블로그 첫 글로 쓸 내 소개 글 초안을 써 줘. 쓰기 전에 나에게 궁금한 것 3가지를 먼저 물어봐 줘.']
+  ];
+  var SAMPLE = ['동네 빵집','아이 키우는 30~40대 엄마','그날 구운 빵만 팔아요'];
+  var state = { tone:0, ask:0 };
+  var $ = function(id){ return document.getElementById(id); };
+  var fields = [$('f1'),$('f2'),$('f3')];
+  var LABELS = ['하는 일','주로 오는 손님','손님이 좋아해 주는 점'];
+  var HEAD = '너는 지금부터 내 일을 알리는 글을 돕는 비서야. 먼저 내가 하는 일을 알려 줄게.';
+
+  function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function chips(boxId, list, key){
+    var box = $(boxId);
+    box.innerHTML = list.map(function(it,i){ return '<button type="button" class="chip" data-i="'+i+'" aria-pressed="'+(state[key]===i)+'">'+it[0]+'</button>'; }).join('');
+    box.addEventListener('click', function(e){
+      var b = e.target.closest('.chip'); if(!b) return;
+      state[key] = Number(b.dataset.i);
+      [].forEach.call(box.children, function(c,i){ c.setAttribute('aria-pressed', String(i===state[key])); });
+      toast(''); render();
+    });
+  }
+  function values(){ return fields.map(function(f){ return f.value.trim(); }); }
+  function plain(){
+    var v = values(), lines = [HEAD,''];
+    v.forEach(function(x,i){ if(x) lines.push('- '+LABELS[i]+': '+x); });
+    lines.push('- 내 말투: '+TONES[state.tone][1]+' (과장하는 말, 광고 같은 말은 빼 줘)');
+    lines.push('', '부탁할 일: '+ASKS[state.ask][1], '', '지킬 것: 내가 알려 주지 않은 사실은 지어내지 마. 모르는 건 나에게 먼저 물어봐 줘.');
+    return lines.join('\n');
+  }
+  function render(){
+    var v = values(), h = [HEAD,''];
+    v.forEach(function(x,i){ h.push('- '+LABELS[i]+': '+(x ? '<mark>'+esc(x)+'</mark>' : '<span class="ph">('+(i+1)+'번 칸에 적어 주세요)</span>')); });
+    h.push('- 내 말투: <mark>'+TONES[state.tone][1]+'</mark> (과장하는 말, 광고 같은 말은 빼 줘)');
+    h.push('', '부탁할 일: <mark>'+esc(ASKS[state.ask][1])+'</mark>', '', '지킬 것: 내가 알려 주지 않은 사실은 지어내지 마. 모르는 건 나에게 먼저 물어봐 줘.');
+    $('out').innerHTML = h.join('\n');
+  }
+  function toast(msg){ $('toast').textContent = msg; }
+  function copy(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){ return navigator.clipboard.writeText(text); }
+    return new Promise(function(res,rej){
+      var t = document.createElement('textarea'); t.value = text; t.setAttribute('readonly',''); t.style.position='fixed'; t.style.opacity='0';
+      document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy') ? res() : rej(); }catch(e){ rej(e); }
+      document.body.removeChild(t);
+    });
+  }
+  chips('tones', TONES, 'tone');
+  chips('asks', ASKS, 'ask');
+  fields.forEach(function(f){ f.addEventListener('input', function(){ toast(''); render(); }); });
+  $('fillBtn').addEventListener('click', function(){
+    var filled = 0; fields.forEach(function(f,i){ if(!f.value.trim()){ f.value = SAMPLE[i]; filled++; } });
+    toast(filled ? '빈칸을 예시로 채웠어요. 사장님 이야기로 바꿔 보세요.' : '이미 다 적으셨어요. 적으신 글은 그대로 두었어요.'); render();
+  });
+  $('copyBtn').addEventListener('click', function(){
+    if(!values()[0]){ toast('1번 칸만이라도 먼저 적어 주세요.'); fields[0].focus(); return; }
+    copy(plain()).then(function(){ toast('복사했어요. 쓰시는 AI 대화창에 붙여 넣어 보세요.'); })
+      .catch(function(){ toast('복사가 막혔어요. 위 상자의 글을 길게 눌러 직접 복사해 주세요.'); });
+  });
+  render();
+
+  var root = document.documentElement, tb = $('themeBtn');
+  function setTheme(t){ root.setAttribute('data-theme', t); tb.textContent = t==='dark' ? '밝게' : '어둡게'; }
+  var saved = null; try{ saved = localStorage.getItem('taste-theme'); }catch(e){}
+  setTheme(saved==='dark' ? 'dark' : 'light');
+  tb.addEventListener('click', function(){ var t = root.getAttribute('data-theme')==='dark' ? 'light' : 'dark'; setTheme(t); try{ localStorage.setItem('taste-theme', t); }catch(e){} });
+})();
+</script>
+</body>
+</html>
