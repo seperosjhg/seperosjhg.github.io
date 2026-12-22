@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seperosjhg.github.io/sitemap.xml
