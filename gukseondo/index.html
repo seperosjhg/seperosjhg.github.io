@@ -108,6 +108,34 @@ figcaption{font-size:16px;color:var(--ink-2);margin-top:10px}
 .press li{padding:14px 0;border-bottom:1px solid var(--line)}
 .press .small{font-size:16px;color:var(--ink-2);margin-top:16px}
 
+.still{padding-top:0}
+.still .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) 186px;gap:clamp(28px,4vw,56px);align-items:end}
+.still .pic{align-self:start}
+.still .pic img{border-radius:18px;width:100%}
+.still p{color:var(--ink-2);margin-top:16px}
+.hang{align-self:start;border-top:9px solid #8A6A3F;border-radius:4px;box-shadow:0 18px 30px -16px rgba(37,35,30,.45)}
+.hang img{width:calc(100% - 12px);margin:0 6px}
+
+.path{background:var(--paper-2)}
+.wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px);padding:0;margin:44px 0 0;list-style:none;align-items:start}
+.climb li:nth-child(1){margin-top:132px}.climb li:nth-child(2){margin-top:88px}.climb li:nth-child(3){margin-top:44px}
+.wall.also{margin-top:clamp(56px,7vw,88px);padding-top:clamp(40px,5vw,60px);border-top:2px solid var(--ink)}
+.wall.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+.fr{display:block;width:100%;padding:6%;border:9px solid var(--navy);border-radius:3px;background:#FFFDF6;box-shadow:0 18px 28px -16px rgba(37,35,30,.55);cursor:zoom-in;transition:transform .2s}
+.fr:hover{transform:translateY(-4px)}
+.fr img{width:100%;aspect-ratio:7/10;object-fit:cover;outline:1px solid #C9A24B;outline-offset:3px}
+.wall em{display:block;font:400 26px/1.2 var(--display);color:var(--navy);margin-top:20px}
+.wall h3{font-size:20px;margin-top:4px}
+.wall p{font-size:17px;line-height:1.6;color:var(--ink-2);margin-top:4px}
+.show{border:0;padding:0;background:var(--paper);color:var(--ink);border-radius:16px;width:min(94vw,620px);max-height:94vh;max-height:94dvh;overflow:auto}
+.show::backdrop{background:rgba(20,26,48,.82)}
+.show-in{padding:18px}
+.show-in img{width:auto;max-height:calc(94vh - 190px);max-height:calc(94dvh - 190px);margin:0 auto;border:1px solid var(--line)}
+.show-in p{text-align:center;font-weight:700;margin:12px 0;line-height:1.5}
+.show-in div{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:10px}
+.show-in button{font:700 18px/1.2 var(--body);min-height:54px;border-radius:12px;border:1px solid var(--navy);background:none;color:var(--navy);cursor:pointer}
+.show-in button.x{background:var(--navy);color:#fff}
+
 .word-from{text-align:center}
 .word-from blockquote{margin:0 auto;max-width:21em;font:400 clamp(28px,3.7vw,42px)/1.5 var(--display);text-wrap:balance}
 .word-from p{margin-top:26px;color:var(--ink-2)}
@@ -164,6 +192,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   .word{bottom:22px;font-size:34px}
   .steps{grid-template-columns:1fr;gap:40px}
   .steps li:nth-child(n){margin-top:0}
+  .still .wrap{grid-template-columns:minmax(0,1fr) 128px;align-items:start;gap:28px 22px}
+  .still .pic{grid-column:1/-1}
+  .wall,.wall.five{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 18px}
+  .climb li:nth-child(n){margin-top:0}
+  .climb li:nth-child(odd),.wall.also li:nth-child(odd){margin-top:28px}
+  .fr{border-width:7px}
+  .wall h3{font-size:19px}
   .hun{grid-template-columns:1fr}
   .hun li{border-left:0;border-top:1px solid var(--line);display:grid;grid-template-columns:8.6em 1fr;column-gap:14px;padding:18px 0;align-items:center}
   .hun li:first-child{border-top:0}
@@ -181,7 +216,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 <body>
 <header class="bar"><div class="bar-in">
   <a class="mark" href="#top"><b>국선도</b><span>가수원 수련원</span></a>
-  <nav aria-label="주요 메뉴"><a href="#about">국선도란</a><a href="#flow">수련 순서</a><a href="#room">수련실</a><a href="#ask">처음 오시는 분</a><a href="#way">오시는 길</a></nav>
+  <nav aria-label="주요 메뉴"><a href="#about">국선도란</a><a href="#flow">수련 순서</a><a href="#room">수련실</a><a href="#master">원장님</a><a href="#ask">처음 오시는 분</a><a href="#way">오시는 길</a></nav>
   <a class="call call-s" href="tel:010-4410-8186"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.6 1.7a12 12 0 0 0 5.9 5.9L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>010-4410-8186</a>
 </div></header>
 
@@ -225,6 +260,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   </dl>
 </div></section>
 
+<section class="still"><div class="wrap">
+  <figure class="pic"><img src="img/sit.jpg" width="1100" height="1312" loading="lazy" alt="폭포 앞 바위에 도복을 입고 앉아 눈을 감고 두 손을 모은 국선도 수련 모습"></figure>
+  <div><h2>물소리 곁에서도<br>숨은 고요합니다</h2><p>자리에 앉아 두 손을 모으고, 눈을 감고, 아랫배로 천천히 숨을 쉽니다.</p><p>국선도에는 별다른 기구가 필요 없습니다. 앉을 자리 하나면 됩니다.</p></div>
+  <div class="hang"><img src="img/banner.jpg" width="462" height="1414" loading="lazy" alt="국선도 배너. 우리민족 고유의 아름다운 심신수련 문화, 사단법인 세계국선도연맹, 벌곡로1379번길 6 2층"></div>
+</div></section>
+
 <section class="flow" id="flow"><div class="wrap">
   <h2>수련은 이렇게 흘러갑니다</h2>
   <p class="lead">어려운 동작부터 시키지 않습니다. 풀고, 숨 쉬고, 쉬는 순서입니다.</p>
@@ -255,6 +296,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   <p class="hun-t">수련원에 걸려 있는 국선도의 가르침, 훈(訓)입니다.</p>
 </div></section>
 
+
+<section class="path" id="master"><div class="wrap">
+  <h2>한 단계씩,<br>꾸준히 걸어온 길</h2>
+  <p class="lead">조병설 원장님이 국선도에서 받은 도단증입니다. 2016년 1지에서 시작해 2023년 5지까지 올라왔습니다. 액자를 누르면 크게 볼 수 있습니다.</p>
+  <ul class="wall climb">
+    <li><button type="button" class="fr" data-k="g1" aria-label="국선도 정각 1지 증서 크게 보기"><img src="img/cert-g1-s.jpg" width="560" height="800" loading="lazy" alt="조병설 원장의 국선도 정각 1지 증서"></button><em>2016년 4월</em><h3>국선도 정각 1지</h3><p>도단증</p></li>
+    <li><button type="button" class="fr" data-k="g2" aria-label="국선도 정각 2지 증서 크게 보기"><img src="img/cert-g2-s.jpg" width="560" height="800" loading="lazy" alt="조병설 원장의 국선도 정각 2지 증서"></button><em>2017년 11월</em><h3>국선도 정각 2지</h3><p>도단증</p></li>
+    <li><button type="button" class="fr" data-k="g4" aria-label="국선도 정각 4지 증서 크게 보기"><img src="img/cert-g4-s.jpg" width="560" height="800" loading="lazy" alt="조병설 원장의 국선도 정각 4지 증서"></button><em>2018년 11월</em><h3>국선도 정각 4지</h3><p>도단증</p></li>
+    <li><button type="button" class="fr" data-k="g5" aria-label="국선도 정각 5지 증서 크게 보기"><img src="img/cert-g5-s.jpg" width="560" height="800" loading="lazy" alt="조병설 원장의 국선도 정각 5지 증서"></button><em>2023년 11월</em><h3>국선도 정각 5지</h3><p>도단증</p></li>
+  </ul>
+  <ul class="wall also">
+    <li><button type="button" class="fr" data-k="sabum" aria-label="국선도 사범 증서 크게 보기"><img src="img/cert-sabum-s.jpg" width="560" height="800" loading="lazy" alt="조병설 원장의 국선도 사범 증서"></button><em>2017년 5월</em><h3>국선도 사범</h3><p>사범 자격증</p></li>
+    <li><button type="button" class="fr" data-k="award" aria-label="전국무예대제전 3위 상장 크게 보기"><img src="img/cert-award-s.jpg" width="560" height="800" loading="lazy" alt="조병설 원장의 전국무예대제전 3위 상장"></button><em>2018년 8월</em><h3>전국무예대제전 3위</h3><p>제12회 대회 국선도 단체전 연무</p></li>
+    <li><button type="button" class="fr" data-k="stretch" aria-label="스트레칭운동 건강관리사 증서 크게 보기"><img src="img/cert-stretch-s.jpg" width="560" height="800" loading="lazy" alt="조병설 원장의 스트레칭운동 건강관리사 증서"></button><em>2025년 5월</em><h3>스트레칭운동 건강관리사</h3><p>사단법인 스트레칭운동협회</p></li>
+    <li><button type="button" class="fr" data-k="med" aria-label="명상지도사 일반 증서 크게 보기"><img src="img/cert-med-s.jpg" width="560" height="800" loading="lazy" alt="조병설 원장의 명상지도사 일반 증서"></button><em>2025년 9월</em><h3>명상지도사 일반</h3><p>호흡·동작명상 과정, 국선명상협회 민간자격</p></li>
+  </ul>
+</div></section>
 
 <section class="word-from"><div class="wrap">
   <blockquote>“처음 오신 분들도 부담 없이 시작하실 수 있도록 제가 직접 지도하며, 한 분 한 분 정성껏 안내해 드립니다.”</blockquote>
@@ -303,6 +361,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 
 <footer><div class="wrap"><span>국선도 가수원 수련원 · 원장 조병설 · 대전광역시 서구 벌곡로1379번길 6, 2층</span><a href="https://blog.naver.com/bscho57" target="_blank" rel="noopener">원장님 블로그</a></div></footer>
 <div class="dock"><a class="call" href="tel:010-4410-8186"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.6 1.7a12 12 0 0 0 5.9 5.9L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>원장님께 전화하기</a></div>
+<dialog class="show" id="show" aria-label="증서 크게 보기"><div class="show-in"><img id="showImg" alt=""><p id="showT"></p><div><button type="button" id="prev">이전</button><button type="button" class="x" id="close">닫기</button><button type="button" id="next">다음</button></div></div></dialog>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -316,6 +375,13 @@ async function copy(t){try{await navigator.clipboard.writeText(t);return true}ca
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>say(await copy(b.dataset.copy)?'주소를 복사했어요':b.dataset.copy)));
 /* 컴퓨터에서는 전화가 바로 걸리지 않을 수 있어 번호도 함께 복사해 둡니다 */
 document.querySelectorAll('a[href^="tel:"]').forEach(a=>a.addEventListener('click',async()=>{if(matchMedia('(hover:hover) and (pointer:fine)').matches){await copy('010-4410-8186');say('010-4410-8186, 휴대폰으로 전화해 주세요 (번호를 복사했어요)')}}));
+
+const frs=[...document.querySelectorAll('.fr')],show=document.getElementById('show'),sImg=document.getElementById('showImg'),sT=document.getElementById('showT');let at=0;
+function hang(i){at=(i+frs.length)%frs.length;const b=frs[at],l=b.parentNode;sImg.src='img/cert-'+b.dataset.k+'.jpg';sImg.alt=b.querySelector('img').alt;sT.textContent=l.querySelector('h3').textContent+', '+l.querySelector('em').textContent}
+frs.forEach((b,i)=>b.addEventListener('click',()=>{hang(i);show.showModal()}));
+document.getElementById('prev').onclick=()=>hang(at-1);document.getElementById('next').onclick=()=>hang(at+1);document.getElementById('close').onclick=()=>show.close();
+show.addEventListener('click',e=>{if(e.target===show)show.close()});
+show.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')hang(at-1);if(e.key==='ArrowRight')hang(at+1)});
 
 const sun=document.getElementById('sun'),word=document.getElementById('word'),go=document.getElementById('go');let on=false;
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
