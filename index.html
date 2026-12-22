@@ -451,7 +451,7 @@ const DATA = {
     { value: '2시간 30만 원', label: '기본 과외 (세팅 당일)' },
     { value: '시간당 10만 원', label: '더 묻고 싶을 때만 추가' },
     { value: '자유 AS', label: '세팅 뒤 피드백은 언제든' },
-    { value: '9곳', label: '함께 세팅한 곳' }
+    { value: '10곳', label: '함께 세팅한 곳' }
   ],
   worries: [
     'AI가 좋다는데, 어디서부터 시작해야 할지 모르겠어요.',
@@ -547,6 +547,7 @@ const DATA = {
     { field: '라이프코칭', type: '블로그', title: '코칭센터 대표 코치님', desc: '처음 온 분 눈높이로 블로그 대문·메뉴를 바꾸고, 블로그 자동화까지 세팅', img: 'cases/coaching_cover.jpg', full: 'cases/coaching_card.jpg' },
     { field: '그림책 심리상담', type: '블로그', title: '그림책 심리상담 선생님', desc: '처음 온 분 눈높이로 블로그 대문을 새로 꾸미고, 블로그 자동화까지 세팅', img: 'cases/namgisuk_cover.jpg', full: 'cases/namgisuk_card.jpg' },
     { field: '심리상담·강의', type: '블로그 + 홈페이지', title: '상담심리전문가·강사 선생님', desc: 'AI 도구 설치부터 블로그 대문 개편, 홈페이지 개설까지. 강의 섭외와 1:1 상담 신청이 첫 화면에서 바로 이어지게 세팅', img: 'cases/heo_cover.jpg', full: 'cases/heo_card.jpg' },
+    { field: '국선도 수련원', type: '홈페이지', title: '국선도 수련원 원장님', desc: '블로그 글과 명함만으로 한 장짜리 홈페이지 개설. 대문 그림, 네이버 지도 길찾기, 누르면 바로 걸리는 전화 문의까지', img: 'cases/gukseondo_cover.jpg', site: 'gukseondo/' },
     { field: '사회복지기관', type: '시연', title: '기관 블로그 자동화 시연', desc: '직원 10여 명 앞에서 AI로 블로그를 세팅하는 과정을 직접 보여 드림. 내년 직원 교육 제안으로 이어짐' }
   ],
   tools: [
@@ -606,10 +607,10 @@ $('talkList').innerHTML = vis(DATA.talks).map(t =>
   `<div class="tl"><div class="t-label1 c-3">${esc(t.date)}</div><div><div class="t-heading2 c-strong">${esc(t.title)}</div><p class="t-body1 c-2" style="margin:4px 0 0">${esc(t.desc)}</p></div></div>`).join('');
 
 $('caseList').innerHTML = vis(DATA.cases).map(c => {
-  const inner = (c.img ? `<div class="case-thumb"><img src="${esc(c.img)}" alt="${esc(c.title)} 블로그 대문" loading="lazy"></div>` : '')
+  const inner = (c.img ? `<div class="case-thumb"><img src="${esc(c.img)}" alt="${esc(c.title)} ${c.site ? '홈페이지' : '블로그'} 대문" loading="lazy"></div>` : '')
     + `<div class="badges"><span class="badge badge-s badge-brand">${esc(c.type || '')}</span><span class="badge badge-s badge-neutral">${esc(c.field)}</span></div><div class="card-heading">${esc(c.title)}</div><div class="t-label1 c-2">${esc(c.desc)}</div>`
-    + (c.full ? '<span class="tbtn tbtn-s">크게 보기 →</span>' : '');
-  return box(c.full, inner); }).join('');
+    + (c.site ? '<span class="tbtn tbtn-s">홈페이지 열어 보기 →</span>' : c.full ? '<span class="tbtn tbtn-s">크게 보기 →</span>' : '');
+  return box(c.site || c.full, inner); }).join('');
 
 $('toolList').innerHTML = vis(DATA.tools).map(t => box(t.url,
   `<div class="badges"><span class="badge badge-s badge-neutral">${esc(t.tag)}</span></div><div class="card-heading">${esc(t.title)}</div><div class="t-label1 c-2">${esc(t.desc)}</div>${t.url ? '<span class="tbtn tbtn-s">열어 보기 →</span>' : ''}`)).join('');
