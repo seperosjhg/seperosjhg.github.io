@@ -86,6 +86,9 @@ section{padding:clamp(72px,10vw,128px) 0}
 .steps p{color:var(--ink-2);margin-top:8px}
 .note{margin-top:44px;color:var(--ink-2);max-width:40em}
 
+.member{margin-top:56px;padding-top:28px;border-top:2px solid var(--ink);font:400 clamp(28px,3.2vw,36px)/1.35 var(--display);color:var(--navy)}
+.member+.note{margin-top:12px}
+
 .room{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
 .room+.room{margin-top:clamp(56px,8vw,104px);grid-template-columns:1fr 1.25fr}
 .room+.room .pic{order:2}
@@ -261,7 +264,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 </div></section>
 
 <section class="still"><div class="wrap">
-  <figure class="pic"><img src="img/sit.jpg" width="1100" height="1312" loading="lazy" alt="폭포 앞 바위에 도복을 입고 앉아 눈을 감고 두 손을 모은 국선도 수련 모습"></figure>
+  <figure class="pic"><img src="img/sit.jpg" width="1100" height="1312" loading="lazy" alt="폭포 앞 바위에 도복을 입고 앉아 눈을 감고 두 손을 모은 조병설 원장"><figcaption>조병설 원장</figcaption></figure>
   <div><h2>물소리 곁에서도<br>숨은 고요합니다</h2><p>자리에 앉아 두 손을 모으고, 눈을 감고, 아랫배로 천천히 숨을 쉽니다.</p><p>국선도에는 별다른 기구가 필요 없습니다. 앉을 자리 하나면 됩니다.</p></div>
   <div class="hang"><img src="img/banner.jpg" width="462" height="1414" loading="lazy" alt="국선도 배너. 우리민족 고유의 아름다운 심신수련 문화, 사단법인 세계국선도연맹, 벌곡로1379번길 6 2층"></div>
 </div></section>
@@ -274,6 +277,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
     <li><img src="img/breath.jpg" width="680" height="560" loading="lazy" alt="원장님과 두 사람이 방석에 앉아 눈을 감고 아랫배에 손을 얹은 그림"><em>그다음</em><h3>아랫배로 숨을 쉬어요</h3><p>눕거나 앉거나 서서, 정해진 자세로 고요히 숨을 쉽니다. 국선도의 중심인 단전행공입니다.</p></li>
     <li><img src="img/rest.jpg" width="680" height="560" loading="lazy" alt="세 사람이 담요를 덮고 나란히 누워 편히 쉬는 그림"><em>끝으로</em><h3>편히 누워 마무리해요</h3><p>힘을 다 내려놓고 쉰 다음, 가벼운 정리운동으로 몸을 깨워 일상으로 돌아갑니다.</p></li>
   </ol>
+  <p class="member">국선도는 회원제로 운영됩니다.</p>
   <p class="note">국선도 수련은 보통 한 번에 1시간 20분에서 1시간 30분쯤 합니다. 저희 수련원의 수련 시간은 전화로 알려 드립니다.</p>
 </div></section>
 
@@ -327,7 +331,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
     <details><summary>양반다리로 오래 못 앉아요.</summary><p>다리를 겹치지 않고 편하게 앉으셔도 됩니다. 누워서 하는 호흡도 있습니다. 무릎이나 허리가 불편하시면 전화하실 때 미리 말씀해 주세요.</p></details>
     <details><summary>눈은 왜 감고 하나요?</summary><p>눈을 감으면 바깥에 쏠려 있던 마음을 숨으로 돌리기가 쉽습니다. 눈을 감아서 불안하거나 어지러우면 뜨고 하셔도 괜찮습니다.</p></details>
     <details><summary>병원에 다니고 있는데 해도 되나요?</summary><p>수술을 받았거나 치료 중이시면 먼저 담당 의사와 상의해 주세요. 국선도는 치료를 대신하지 않습니다. 오시기 전에 원장님께도 몸 상태를 알려 주세요.</p></details>
-    <details><summary>비용은 얼마인가요?</summary><p>비용은 전화로 안내해 드립니다. 010-4410-8186으로 전화 주세요.</p></details>
+    <details><summary>비용은 얼마인가요?</summary><p>국선도는 회원제로 운영됩니다. 비용은 전화로 안내해 드립니다. 010-4410-8186으로 전화 주세요.</p></details>
   </div>
 </div></section>
 
@@ -345,7 +349,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   <div class="info">
       <dl>
         <div><dt>주소</dt><dd>대전광역시 서구 벌곡로1379번길 6, 2층<br>(가수원동, 조은부동산 2층)<br><button class="copy" type="button" data-copy="대전광역시 서구 벌곡로1379번길 6, 2층">주소 복사</button></dd></div>
-        <div><dt>여는 시간</dt><dd>오전 9시부터 오후 6시까지<br>쉬는 날은 전화로 확인해 주세요.</dd></div>
+        <div><dt>여는 시간</dt><dd>오전 9시부터 오후 6시까지, 회원제 운영<br>쉬는 날은 전화로 확인해 주세요.</dd></div>
         <div><dt>전화</dt><dd><a href="tel:010-4410-8186">010-4410-8186</a></dd></div>
       </dl>
   </div>
