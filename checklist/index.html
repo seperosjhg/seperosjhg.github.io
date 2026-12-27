@@ -54,6 +54,7 @@ h1{font-size:30px;line-height:1.35;margin:16px 0 8px;letter-spacing:-.02em}
     <div class="btns">
       <a class="btn p" href="https://pf.kakao.com/_LFxaDX/chat" target="_blank" rel="noopener">결과 들고 카톡으로 물어보기</a>
       <button class="btn o" id="copyBtn" type="button">결과 복사하기</button>
+      <button class="btn o" id="aiBtn" type="button">내 AI에게 물어볼 글 복사</button>
       <button class="btn o" type="button" onclick="window.print()">인쇄·PDF로 저장</button>
     </div>
   </div>
@@ -81,6 +82,12 @@ document.getElementById('copyBtn').onclick=()=>{
   const boxes=[...qs.querySelectorAll('input')];
   const txt='[홍보 셀프 점검표 결과] '+boxes.filter(b=>b.checked).length+'/10\n못 한 것: '+boxes.filter(b=>!b.checked).map(b=>(+b.dataset.i+1)+'번').join(', ');
   navigator.clipboard.writeText(txt).then(()=>{document.getElementById('copyBtn').textContent='복사했어요';});
+};
+document.getElementById('aiBtn').onclick=()=>{
+  const boxes=[...qs.querySelectorAll('input')], line=(b)=>'- '+ITEMS[b.dataset.i][0];
+  const yes=boxes.filter(b=>b.checked).map(line).join('\n')||'- 없음', no=boxes.filter(b=>!b.checked).map(line).join('\n')||'- 없음';
+  const txt='나는 작은 가게(또는 1인 사업)를 하고 있고, 아래는 홍보 셀프 점검표 결과야.\n\n[하고 있는 것]\n'+yes+'\n\n[아직 못 한 것]\n'+no+'\n\n먼저 내 업종과 하루에 낼 수 있는 시간을 물어봐 줘. 답을 들은 뒤 못 한 것 가운데 이번 주에 할 일 하나만 고르고, 30분 안에 끝낼 순서로 알려 줘. 매출이 는다는 약속은 하지 마.\n\n점검표: https://seperosjhg.github.io/checklist/';
+  navigator.clipboard.writeText(txt).then(()=>{document.getElementById('aiBtn').textContent='복사했어요. 쓰시는 AI에 붙여 넣으세요';});
 };
 </script>
 </body>
