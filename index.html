@@ -232,11 +232,12 @@ html[data-astryx-theme][data-theme="light"]{
   --color-background-body:#F7F2E8; --color-background-muted:#EFE7D8; --color-background-surface:#FBF7EF; --color-background-card:#FFFDF8;
   --color-text-primary:#2E2620; --color-text-secondary:#6B5E54; --color-text-disabled:#B5A99B;
   --color-border:#E8DECD; --color-border-emphasized:#D9CBB4;
-  --color-accent:#2C3A5A; --color-accent-muted:#DDEFE7; --color-text-accent:#2F7D66;
+  --color-accent:#2C3A5A; --color-accent-muted:#DDEFE7; --color-text-accent:#276E59;
 }
 html[data-theme="light"] .hero::before{display:none}
 html[data-theme="light"] .box{box-shadow:0 1px 0 rgba(46,38,32,.04),0 8px 24px -12px rgba(46,38,32,.18)}
-html[data-theme="light"] .logo-en{color:#2F7D66}
+html[data-theme="light"] .logo-en{color:#276E59}
+html[data-theme="light"]{--fg-3:var(--color-text-secondary)}
 .hero-art{position:absolute;right:24px;top:64px;width:300px;height:300px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 8px #FFFDF8,0 0 0 11px #4FB393,0 18px 40px -18px rgba(46,38,32,.35)}
 .hero > :not(.hero-art){position:relative}
 .hero h1,.hero .lead{max-width:min(760px,calc(100% - 340px))!important}
@@ -300,6 +301,9 @@ body{word-break:keep-all;overflow-wrap:anywhere}
 .days{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
 .dayc{display:flex;flex-direction:column;gap:8px}
 .daynum{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;font-size:14px}
+html[data-theme="dark"] .daynum{color:var(--color-background-body)}
+html[data-theme="dark"] .soft :is(.c-2,.c-3){color:var(--fg)}
+html[data-theme="dark"] .soft .badge-brand{color:#fff}
 @media (max-width:991px){.cans{grid-template-columns:repeat(2,1fr)}.days{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:767px){.cans,.days{grid-template-columns:1fr}}
 </style>
@@ -455,7 +459,7 @@ body{word-break:keep-all;overflow-wrap:anywhere}
    - 〔확인〕이 붙은 칸은 공개 전에 사실을 확인하고 지우세요.
    ===================================================================== */
 const DATA = {
-  updated: '2026-12-27',
+  updated: '2027-01-02',
   hero: {
     eyebrow: '알아서홍보 by 조차장 · 블로그·SNS 홍보 자동화 1:1 AI 과외',
     title: 'AI, 생각보다 훨씬 많은 일이 됩니다',
@@ -617,7 +621,7 @@ $('ctaBottom').textContent = DATA.hero.cta.label; $('ctaBottom').href = DATA.her
 
 $('writingList').innerHTML = vis(DATA.writing).map(w => box(w.url,
   `<div class="badges"><span class="badge badge-s badge-brand">${esc(w.media)}</span><span class="badge badge-s badge-outlined">${esc(w.date)}</span></div>
-   <div class="card-heading">${esc(w.title)}</div><div class="t-label2 c-3">${esc(w.note)}</div>${w.url ? '<span class="tbtn tbtn-s">읽으러 가기 →</span>' : ''}`)).join('');
+   <div class="card-heading">${esc(w.title)}</div><div class="t-label2 c-3">${esc(w.note)}</div>${w.url ? '<span class="tbtn tbtn-s">읽으러 가기</span>' : ''}`)).join('');
 
 $('talkList').innerHTML = vis(DATA.talks).map(t =>
   `<div class="tl"><div class="t-label1 c-3">${esc(t.date)}</div><div><div class="t-heading2 c-strong">${esc(t.title)}</div><p class="t-body1 c-2" style="margin:4px 0 0">${esc(t.desc)}</p></div></div>`).join('');
@@ -625,14 +629,14 @@ $('talkList').innerHTML = vis(DATA.talks).map(t =>
 $('caseList').innerHTML = vis(DATA.cases).map(c => {
   const inner = (c.img ? `<div class="case-thumb"><img src="${esc(c.img)}" alt="${esc(c.title)} ${c.site ? '홈페이지' : '블로그'} 대문" loading="lazy"></div>` : '')
     + `<div class="badges"><span class="badge badge-s badge-brand">${esc(c.type || '')}</span><span class="badge badge-s badge-neutral">${esc(c.field)}</span></div><div class="card-heading">${esc(c.title)}</div><div class="t-label1 c-2">${esc(c.desc)}</div>`
-    + (c.site ? '<span class="tbtn tbtn-s">홈페이지 열어 보기 →</span>' : c.full ? '<span class="tbtn tbtn-s">크게 보기 →</span>' : '');
+    + (c.site ? '<span class="tbtn tbtn-s">홈페이지 열어 보기</span>' : c.full ? '<span class="tbtn tbtn-s">크게 보기</span>' : '');
   return box(c.site || c.full, inner); }).join('');
 
 $('toolList').innerHTML = vis(DATA.tools).map(t => box(t.url,
-  `<div class="badges"><span class="badge badge-s badge-neutral">${esc(t.tag)}</span></div><div class="card-heading">${esc(t.title)}</div><div class="t-label1 c-2">${esc(t.desc)}</div>${t.url ? '<span class="tbtn tbtn-s">열어 보기 →</span>' : ''}`)).join('');
+  `<div class="badges"><span class="badge badge-s badge-neutral">${esc(t.tag)}</span></div><div class="card-heading">${esc(t.title)}</div><div class="t-label1 c-2">${esc(t.desc)}</div>${t.url ? '<span class="tbtn tbtn-s">열어 보기</span>' : ''}`)).join('');
 
 $('channelList').innerHTML = vis(DATA.channels).map(c =>
-  `<a class="box" href="${esc(c.url)}" target="_blank" rel="noopener"><span><span class="t-headline2 c-strong" style="display:block">${esc(c.name)}</span><span class="t-caption1 c-3">${esc(c.handle)}</span></span><span class="c-3">→</span></a>`).join('');
+  `<a class="box" href="${esc(c.url)}" target="_blank" rel="noopener"><span><span class="t-headline2 c-strong" style="display:block">${esc(c.name)}</span><span class="t-caption1 c-3">${esc(c.handle)}</span></span></a>`).join('');
 
 $('footer').textContent = `© 조현규 · 마지막 업데이트 ${DATA.updated} · 디자인: Meta Astryx butter 테마 (MIT), 글꼴: Outfit·Sarina·Pretendard (OFL)`;
 
