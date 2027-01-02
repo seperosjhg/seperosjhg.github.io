@@ -202,13 +202,13 @@ svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z
 .avatar{width:84px;height:84px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;font-size:30px;font-weight:800;background:var(--surface-2);border:3px solid var(--brand);color:var(--brand)}
 .core .name{font-size:22px;font-weight:800}
 .core .cls{font-size:13px;opacity:.75;margin:4px 0 12px}
-.lv{display:inline-block;background:var(--brand);color:#fff;font-weight:800;border-radius:8px;padding:3px 10px;font-size:13px;margin-bottom:10px}
+.lv{display:inline-block;background:var(--brand);color:#111;font-weight:800;border-radius:8px;padding:3px 10px;font-size:13px;margin-bottom:10px}
 .xp{height:12px;border-radius:6px;background:var(--surface-2);overflow:hidden;border:1px solid var(--line)}
 .xp i{display:block;height:100%;background:var(--brand)}
 .xpt{font-size:12px;opacity:.75;margin-top:6px;font-variant-numeric:tabular-nums}
 .br{z-index:1;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--bc);border-radius:16px;padding:14px 14px 10px}
 .br h2{margin:0 0 2px;font-size:17px;display:flex;align-items:center;gap:8px}
-.br h2 .ic{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-size:13px;font-weight:800;background:color-mix(in srgb,var(--bc) 22%,transparent);color:var(--bc)}
+.br h2 .ic{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-size:13px;font-weight:800;background:color-mix(in srgb,var(--bc) 22%,transparent);color:color-mix(in srgb,var(--bc) 72%,#fff)}
 .br .bl{font-size:12px;opacity:.7;margin:0 0 10px 36px}
 .br .lvb{margin-left:auto;font-size:12px;font-weight:700;color:var(--bc)}
 .node{position:relative;display:flex;gap:10px;padding:8px 0 8px 0}
@@ -218,7 +218,7 @@ svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z
 .node.lock .ttl{opacity:.6}
 .ttl{font-size:14px;font-weight:700;line-height:1.35}
 .meta{font-size:12px;opacity:.72;margin-top:2px;line-height:1.4}
-.num{display:inline-block;margin-top:4px;font-size:12px;font-weight:700;color:var(--bc);background:color-mix(in srgb,var(--bc) 14%,transparent);border-radius:6px;padding:2px 7px;font-variant-numeric:tabular-nums}
+.num{display:inline-block;margin-top:4px;font-size:12px;font-weight:700;color:color-mix(in srgb,var(--bc) 72%,#fff);background:color-mix(in srgb,var(--bc) 14%,transparent);border-radius:6px;padding:2px 7px;font-variant-numeric:tabular-nums}
 .pos-1{grid-column:1;grid-row:1}.pos-2{grid-column:2;grid-row:1}.pos-3{grid-column:3;grid-row:1}
 .pos-4{grid-column:1;grid-row:2}.pos-5{grid-column:3;grid-row:2}
 .pos-6{grid-column:1;grid-row:3}.pos-7{grid-column:2;grid-row:3}.pos-8{grid-column:3;grid-row:3}
@@ -233,9 +233,9 @@ svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z
 .log{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .mon{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px}
 .mon .m{font-weight:800;font-size:15px;display:flex;justify-content:space-between}
-.mon .m small{font-weight:700;color:var(--brand)}
+.mon .m small{font-weight:700;color:color-mix(in srgb,var(--brand) 72%,#fff)}
 .mon ul{margin:8px 0 0;padding-left:16px;font-size:12px;line-height:1.55;opacity:.85}
-.mon.quiet{opacity:.55}
+.mon.quiet{opacity:.75}
 .note{font-size:12px;opacity:.6;margin-top:18px;line-height:1.6}
 .legend{display:flex;gap:14px;font-size:12px;opacity:.75;align-items:center;flex-wrap:wrap}
 .legend .d{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--brand);vertical-align:-2px;margin-right:4px}
